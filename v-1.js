@@ -17,7 +17,7 @@ const translations = {
     nav_deepdives: "blog",
     nav_study: "study",
     nav_contact: "contact",
-    projects_note: "10 entries -- open a card for details and links",
+    projects_note: "11 entries -- open a card for details and links",
     projects_kicker: "Selected builds",
     projects_title: "Projects behind the signal.",
     project_open: "open project file",
@@ -33,6 +33,10 @@ const translations = {
     project_csca_title: "CSCA Math",
     project_csca_copy:
       "A platform that prepares students for the CSCA mathematics exam: a starting diagnostic, 20 lessons with practice and two timed mock exams of 48 questions. Built by two developers; I made the diagnostic, skill practice and review, the FAQ chat and the deployment.",
+    project_rooms_tag: "Gift to the university",
+    project_rooms_title: "Room booking for Coventry University Kazakhstan",
+    project_rooms_copy:
+      "A site where students and staff find a free room on a schedule or a floor map and book it. Small rooms are booked at once, the rest go to an administrator, and everyone gets an email. Developed with Islam Bissen.",
     project_primeteens_tag: "Summer school platform",
     project_primeteens_title: "PrimeTeens mentor bot and platform",
     project_primeteens_copy:
@@ -221,7 +225,7 @@ const translations = {
     nav_study: "учёба",
     nav_contact: "контакты",
     projects_note:
-      "10 записей -- откройте карточку, там подробности и ссылки",
+      "11 записей -- откройте карточку, там подробности и ссылки",
     projects_kicker: "Избранные проекты",
     projects_title: "Проекты за цифрами.",
     project_open: "открыть проект",
@@ -237,6 +241,10 @@ const translations = {
     project_csca_title: "CSCA Math",
     project_csca_copy:
       "Платформа подготовки к экзамену CSCA по математике: стартовая диагностика, 20 уроков с практикой и два пробника на время по 48 вопросов. Делали вдвоём; на мне диагностика, практика по навыкам и повторение, чат с вопросами и развёртывание.",
+    project_rooms_tag: "Подарок университету",
+    project_rooms_title: "Бронирование комнат Coventry University Kazakhstan",
+    project_rooms_copy:
+      "Сайт, где студенты и сотрудники находят свободную комнату в расписании или на плане этажа и бронируют её. Небольшие комнаты бронируются сразу, остальные одобряет администратор, всем приходят письма. Сделано вместе с Исламом Бисеном.",
     project_primeteens_tag: "Платформа летней школы",
     project_primeteens_title: "Бот и платформа для менторов PrimeTeens",
     project_primeteens_copy:
@@ -429,7 +437,7 @@ const translations = {
     nav_study: "оқу",
     nav_contact: "байланыс",
     projects_note:
-      "10 жазба -- толығырақ ақпарат пен сілтемелер карточканың ішінде",
+      "11 жазба -- толығырақ ақпарат пен сілтемелер карточканың ішінде",
     projects_kicker: "Таңдаулы жобалар",
     projects_title: "Сандардың артындағы жобалар.",
     project_open: "жобаны ашу",
@@ -445,6 +453,10 @@ const translations = {
     project_csca_title: "CSCA Math",
     project_csca_copy:
       "CSCA математика емтиханына дайындайтын платформа: бастапқы диагностика, практикасы бар 20 сабақ және уақытпен өтетін 48 сұрақтық екі сынақ емтиханы. Екі әзірлеуші жасадық; менің бөлігім: диагностика, дағдылар бойынша практика мен қайталау, сұрақ-жауап чаты және серверге орналастыру.",
+    project_rooms_tag: "Университетке сыйлық",
+    project_rooms_title: "Coventry University Kazakhstan бөлмелерін брондау",
+    project_rooms_copy:
+      "Студенттер мен қызметкерлер бос бөлмені кестеден немесе қабат жоспарынан тауып, брондайтын сайт. Шағын бөлмелер бірден брондалады, қалғанын әкімші мақұлдайды, барлығына хат келеді. Ислам Бисенмен бірге жасалған.",
     project_primeteens_tag: "Жазғы мектеп платформасы",
     project_primeteens_title:
       "PrimeTeens менторларына арналған бот пен платформа",
@@ -642,6 +654,10 @@ const modalMeta = {
     command: "$ open /projects/csca_math.platform",
     links: [{ label: "link_live", href: "https://csca.31-220-92-154.sslip.io/" }],
   },
+  "project-rooms": {
+    command: "$ open /projects/rooms.booking",
+    links: [{ label: "link_live", href: "https://booking.31-220-92-154.sslip.io/" }],
+  },
   "project-primeteens": {
     command: "$ open /projects/primeteens.platform",
     links: [{ label: "link_repo", href: "https://github.com/sprinterz5/prime-teens" }],
@@ -824,6 +840,29 @@ const modalContent = {
             { title: "Teacher view", meta: "Skill reports", copy: "A teacher sees which skills each assigned student struggles with and can share a link to focused practice." },
             { title: "FAQ chat", meta: "Ollama / local model", copy: "A conversational assistant for course questions, built to work with a local model instead of an outside AI service." },
             { title: "Deployment", meta: "Docker / PostgreSQL / VPS", copy: "I run the live site: backups before each update, a rehearsal on a copy of the database and 100+ automated tests." },
+          ],
+        },
+      ],
+    },
+    "project-rooms": {
+      kicker: "Project file",
+      title: "Room booking for Coventry University Kazakhstan",
+      intro: "It began as a team assignment. We later rebuilt it as a separate product to give to the university. The site is running; the class timetable in it is sample data until the university provides the real one.",
+      groups: [
+        {
+          title: "For people",
+          items: [
+            { title: "Finding a room", meta: "Schedule / floor map / week and month", copy: "Pick the number of people and the time, and the site suggests the best free rooms or similar ones if a room is taken." },
+            { title: "Requests", meta: "Limits, clubs, IT and sound support", copy: "Students have booking limits. A request can name a club and ask for technical help." },
+            { title: "Administration", meta: "Approvals / closures / rooms / roles", copy: "Administrators approve or decline with a reason, close rooms for repairs and set opening hours." },
+          ],
+        },
+        {
+          title: "How it is built",
+          items: [
+            { title: "No double bookings", meta: "SQLite rule + one write queue", copy: "The database itself refuses overlapping bookings. In a test of 384 simultaneous requests none overlapped." },
+            { title: "Sign-in", meta: "Emailed codes, no passwords", copy: "Only university addresses are accepted, and the database stores only hashes of the sign-in keys." },
+            { title: "Stack", meta: "React / TypeScript / Express / SQLite / Docker", copy: "83 automated tests, an interface in English, Russian and Kazakh, light and dark themes." },
           ],
         },
       ],
@@ -1236,6 +1275,29 @@ const modalContent = {
         },
       ],
     },
+    "project-rooms": {
+      kicker: "Проект",
+      title: "Бронирование комнат Coventry University Kazakhstan",
+      intro: "Начиналось как командное учебное задание. Потом мы переделали его в отдельный продукт, чтобы подарить университету. Сайт работает; расписание занятий в нём пока пробное, до настоящего от университета.",
+      groups: [
+        {
+          title: "Для людей",
+          items: [
+            { title: "Поиск комнаты", meta: "Расписание / план этажа / неделя и месяц", copy: "Указываешь число людей и время, а сайт предлагает лучшие свободные комнаты или похожие, если нужная занята." },
+            { title: "Заявки", meta: "Лимиты, клубы, помощь IT и звук", copy: "У студентов есть лимиты на брони. В заявке можно указать клуб и попросить техническую помощь." },
+            { title: "Администрирование", meta: "Одобрение / закрытия / комнаты / роли", copy: "Администраторы одобряют заявки или отказывают с причиной, закрывают комнаты на ремонт и задают часы работы." },
+          ],
+        },
+        {
+          title: "Как устроено",
+          items: [
+            { title: "Без двойных броней", meta: "Правило в SQLite + одна очередь записи", copy: "База сама не принимает пересекающиеся брони. В тесте на 384 одновременных запроса пересечений не было." },
+            { title: "Вход", meta: "Код из письма, без паролей", copy: "Подходят только университетские адреса, а в базе хранятся лишь хеши ключей входа." },
+            { title: "Стек", meta: "React / TypeScript / Express / SQLite / Docker", copy: "83 автотеста, интерфейс на английском, русском и казахском, светлая и тёмная темы." },
+          ],
+        },
+      ],
+    },
     "project-primeteens": {
       kicker: "Проект",
       title: "Бот и платформа для менторов PrimeTeens",
@@ -1640,6 +1702,29 @@ const modalContent = {
             { title: "Оқытушы кабинеті", meta: "Дағдылар бойынша есептер", copy: "Оқытушы өзіне бекітілген әр оқушының қай дағдысы әлсіз екенін көреді және қажетті практикаға сілтеме жібере алады." },
             { title: "Сұрақ-жауап чаты", meta: "Ollama / жергілікті модель", copy: "Курс туралы сұрақтарға диалог түрінде жауап беретін көмекші. Сыртқы AI-сервиссіз, жергілікті модельмен жұмыс істеуге арналған." },
             { title: "Серверге орналастыру", meta: "Docker / PostgreSQL / VPS", copy: "Жұмыс істеп тұрған сайтты мен жүргіземін: әр жаңартудың алдында сақтық көшірме, дерекқор көшірмесінде алдын ала тексеру және 100-ден астам автотест." },
+          ],
+        },
+      ],
+    },
+    "project-rooms": {
+      kicker: "Жоба",
+      title: "Coventry University Kazakhstan бөлмелерін брондау",
+      intro: "Топтық оқу тапсырмасынан басталды. Кейін біз оны университетке сыйлау үшін жеке өнім етіп қайта жасадық. Сайт жұмыс істеп тұр; ондағы сабақ кестесі университет нағызын бергенше сынама болып тұр.",
+      groups: [
+        {
+          title: "Адамдарға",
+          items: [
+            { title: "Бөлме іздеу", meta: "Кесте / қабат жоспары / апта және ай", copy: "Адам саны мен уақытты көрсетесіз, сайт ең қолайлы бос бөлмелерді, ал керегі бос болмаса, ұқсастарын ұсынады." },
+            { title: "Өтініштер", meta: "Шектеулер, клубтар, IT және дыбыс көмегі", copy: "Студенттерге брондау шектеулері бар. Өтініште клубты көрсетіп, техникалық көмек сұрауға болады." },
+            { title: "Басқару", meta: "Мақұлдау / жабу / бөлмелер / рөлдер", copy: "Әкімшілер өтінішті мақұлдайды немесе себебін жазып қабылдамайды, бөлмені жөндеуге жабады және жұмыс уақытын белгілейді." },
+          ],
+        },
+        {
+          title: "Қалай жасалған",
+          items: [
+            { title: "Қос брондау жоқ", meta: "SQLite ережесі + бір жазу кезегі", copy: "Дерекқордың өзі қабаттасатын брондарды қабылдамайды. Бір мезгілдегі 384 сұраумен жасалған сынақта қабаттасу болған жоқ." },
+            { title: "Кіру", meta: "Хаттағы код, құпиясөз жоқ", copy: "Тек университет пошталары қабылданады, ал дерекқорда кіру кілттерінің хештері ғана сақталады." },
+            { title: "Стек", meta: "React / TypeScript / Express / SQLite / Docker", copy: "83 автотест, ағылшын, орыс және қазақ тілдеріндегі интерфейс, ашық және күңгірт тақырыптар." },
           ],
         },
       ],

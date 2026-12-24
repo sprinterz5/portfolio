@@ -641,6 +641,10 @@ h3 {
   border-color: color-mix(in srgb, var(--sky) 35%, transparent);
 }
 
+.feature-card + .feature-card {
+  margin-top: 14px;
+}
+
 .feature-research .feature-shot {
   border-left: 0;
   border-right: 2px solid var(--line);

@@ -23,5 +23,6 @@ Projects mentioned on the site: [Shiftray](https://github.com/sprinterz5/shiftra
 [Roomly](https://github.com/sprinterz5/roomly),
 [bloody-w95-linux](https://github.com/sprinterz5/bloody-w95-linux),
 [hacknu26](https://github.com/sprinterz5/hacknu26),
-[keyboard-ghost-filter](https://github.com/sprinterz5/keyboard-ghost-filter), and the live sites [library.coventry.edu.kz](https://library.coventry.edu.kz/)
+[keyboard-ghost-filter](https://github.com/sprinterz5/keyboard-ghost-filter), and the live sites [library.coventry.edu.kz](https://library.coventry.edu.kz/),
+[room booking for Coventry University Kazakhstan](https://booking.31-220-92-154.sslip.io/)
 and [CSCA Math](https://csca.31-220-92-154.sslip.io/).
