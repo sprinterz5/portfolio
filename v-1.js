@@ -17,7 +17,7 @@ const translations = {
     nav_deepdives: "blog",
     nav_study: "study",
     nav_contact: "contact",
-    projects_note: "8 entries -- open a card for details and links",
+    projects_note: "10 entries -- open a card for details and links",
     projects_kicker: "Selected builds",
     projects_title: "Projects behind the signal.",
     project_open: "open project file",
@@ -25,6 +25,14 @@ const translations = {
     project_shiftray_title: "Shiftray",
     project_shiftray_copy:
       "A tray app for ASUS laptops on Linux: power modes, fan curves, GPU switching, keyboard lighting, battery limits and the Fn keys in one small window. Released as an AppImage and as Fedora and Arch packages, translated into 7 languages.",
+    project_reports_tag: "Internal web platform",
+    project_reports_title: "Safety reporting platform for a railway",
+    project_reports_copy:
+      "Stations used to send monthly safety reports as Excel files that were combined by hand. The platform collects them through a web form, checks the numbers and builds the summary, charts and the official Excel file.",
+    project_csca_tag: "EdTech platform",
+    project_csca_title: "CSCA Math",
+    project_csca_copy:
+      "A platform that prepares students for the CSCA mathematics exam: a starting diagnostic, 20 lessons with practice and two timed mock exams of 48 questions. Built by two developers; I made the diagnostic, skill practice and review, the FAQ chat and the deployment.",
     project_primeteens_tag: "Summer school platform",
     project_primeteens_title: "PrimeTeens mentor bot and platform",
     project_primeteens_copy:
@@ -213,7 +221,7 @@ const translations = {
     nav_study: "учёба",
     nav_contact: "контакты",
     projects_note:
-      "8 записей -- откройте карточку, там подробности и ссылки",
+      "10 записей -- откройте карточку, там подробности и ссылки",
     projects_kicker: "Избранные проекты",
     projects_title: "Проекты за цифрами.",
     project_open: "открыть проект",
@@ -221,6 +229,14 @@ const translations = {
     project_shiftray_title: "Shiftray",
     project_shiftray_copy:
       "Приложение в трее для ноутбуков ASUS на Linux: режимы питания, кривые вентиляторов, переключение видеокарты, подсветка клавиатуры, лимит заряда и клавиши Fn в одном маленьком окне. Выходит как AppImage и как пакеты для Fedora и Arch, переведено на 7 языков.",
+    project_reports_tag: "Внутренняя веб-платформа",
+    project_reports_title: "Платформа отчётов по безопасности на железной дороге",
+    project_reports_copy:
+      "Станции присылали ежемесячные отчёты в Excel, и их сводили вручную. Платформа собирает отчёты через веб-форму, проверяет цифры и сама строит свод, графики и официальный Excel-файл.",
+    project_csca_tag: "Образовательная платформа",
+    project_csca_title: "CSCA Math",
+    project_csca_copy:
+      "Платформа подготовки к экзамену CSCA по математике: стартовая диагностика, 20 уроков с практикой и два пробника на время по 48 вопросов. Делали вдвоём; на мне диагностика, практика по навыкам и повторение, чат с вопросами и развёртывание.",
     project_primeteens_tag: "Платформа летней школы",
     project_primeteens_title: "Бот и платформа для менторов PrimeTeens",
     project_primeteens_copy:
@@ -413,7 +429,7 @@ const translations = {
     nav_study: "оқу",
     nav_contact: "байланыс",
     projects_note:
-      "8 жазба -- толығырақ ақпарат пен сілтемелер карточканың ішінде",
+      "10 жазба -- толығырақ ақпарат пен сілтемелер карточканың ішінде",
     projects_kicker: "Таңдаулы жобалар",
     projects_title: "Сандардың артындағы жобалар.",
     project_open: "жобаны ашу",
@@ -421,6 +437,14 @@ const translations = {
     project_shiftray_title: "Shiftray",
     project_shiftray_copy:
       "Linux-тағы ASUS ноутбуктеріне арналған трей қосымшасы: қуат режимдері, желдеткіш қисықтары, бейнекартаны ауыстыру, пернетақта жарығы, заряд шегі және Fn пернелері бір шағын терезеде. AppImage және Fedora мен Arch пакеттері ретінде шығады, 7 тілге аударылған.",
+    project_reports_tag: "Ішкі веб-платформа",
+    project_reports_title: "Теміржолдағы қауіпсіздік есептерінің платформасы",
+    project_reports_copy:
+      "Станциялар ай сайынғы есептерді Excel файлымен жіберіп, олар қолмен біріктірілетін. Платформа есептерді веб-форма арқылы жинайды, сандарды тексереді және жиынтықты, графиктерді, ресми Excel файлын өзі құрады.",
+    project_csca_tag: "Білім беру платформасы",
+    project_csca_title: "CSCA Math",
+    project_csca_copy:
+      "CSCA математика емтиханына дайындайтын платформа: бастапқы диагностика, практикасы бар 20 сабақ және уақытпен өтетін 48 сұрақтық екі сынақ емтиханы. Екі әзірлеуші жасадық; менің бөлігім: диагностика, дағдылар бойынша практика мен қайталау, сұрақ-жауап чаты және серверге орналастыру.",
     project_primeteens_tag: "Жазғы мектеп платформасы",
     project_primeteens_title:
       "PrimeTeens менторларына арналған бот пен платформа",
@@ -613,6 +637,11 @@ const modalMeta = {
       },
     ],
   },
+  "project-reports": { command: "$ open /projects/safety_reports.platform" },
+  "project-csca": {
+    command: "$ open /projects/csca_math.platform",
+    links: [{ label: "link_live", href: "https://csca.31-220-92-154.sslip.io/" }],
+  },
   "project-primeteens": {
     command: "$ open /projects/primeteens.platform",
     links: [{ label: "link_repo", href: "https://github.com/sprinterz5/prime-teens" }],
@@ -749,6 +778,52 @@ const modalContent = {
             { title: "Design choice", meta: "A window for asusd, not a replacement", copy: "The app writes no hardware files itself: asusctl and Cardwire do the hardware work, so settings keep working with the app closed." },
             { title: "Transparency", meta: "Every system change listed and undoable", copy: "Before any password prompt it says what it will change and why, and a System changes view has an Undo button for each change." },
             { title: "Shipping", meta: "AppImage / Fedora COPR / Arch / 7 languages", copy: "One-click updates that verify GitHub's SHA-256, a test suite, and a translation is one JSON file." },
+          ],
+        },
+      ],
+    },
+    "project-reports": {
+      kicker: "Project file",
+      title: "Safety reporting platform for a railway",
+      intro: "An internal platform that replaces monthly Excel reports from many stations with one place to submit, check and summarise them. The code and the data are private, so this page describes only how it works.",
+      groups: [
+        {
+          title: "Reporting",
+          items: [
+            { title: "Web form", meta: "Checks while typing", copy: "Unusual numbers are flagged before sending. Last year's figures are locked, and a station can report a mistake in them from the same form." },
+            { title: "Excel import", meta: "openpyxl parser", copy: "Old reports in differing layouts are recognised, shown for review and then accepted or rejected." },
+            { title: "Summary", meta: "Tables, charts, official Excel", copy: "Monthly and year-to-date totals, the reasons behind a rise, and an export in the official template." },
+          ],
+        },
+        {
+          title: "How it is built",
+          items: [
+            { title: "Modular core", meta: "web -> forms -> core", copy: "The core knows nothing about a specific report, so a new indicator is added as a form description and not as another app." },
+            { title: "Access", meta: "Roles and an action log", copy: "Stations, regions and the central office each see their own part, and changes are recorded." },
+            { title: "Reliability", meta: "Python / Flask / SQLite / unittest", copy: "Automated tests compare the parser's output with saved results, so a change cannot silently alter the numbers." },
+          ],
+        },
+      ],
+    },
+    "project-csca": {
+      kicker: "Project file",
+      title: "CSCA Math",
+      intro: "CSCA is the entrance exam for studying in China. The platform takes a student from a first level check to a full mock exam. It is a two-person project with private code, so this page covers my part.",
+      groups: [
+        {
+          title: "Learning",
+          items: [
+            { title: "Starting diagnostic", meta: "No account needed", copy: "A short test finds weak topics and recommends which lessons to open first." },
+            { title: "Practice by skill", meta: "Checked templates, fresh variants", copy: "Problems are built from templates with verified answers, including graphs, tables and histograms. Weak skills come back for review after a pause." },
+            { title: "Second mock exam", meta: "48 questions / 60 minutes", copy: "A second verified variant, so a student can measure progress on questions they have not seen." },
+          ],
+        },
+        {
+          title: "Around the course",
+          items: [
+            { title: "Teacher view", meta: "Skill reports", copy: "A teacher sees which skills each assigned student struggles with and can share a link to focused practice." },
+            { title: "FAQ chat", meta: "Ollama / local model", copy: "Answers questions about the course in a conversation, using a model that runs on our own machine." },
+            { title: "Deployment", meta: "Docker / PostgreSQL / VPS", copy: "I run the live site: backups before each update, a rehearsal on a copy of the database and 100+ automated tests." },
           ],
         },
       ],
@@ -1115,6 +1190,52 @@ const modalContent = {
         },
       ],
     },
+    "project-reports": {
+      kicker: "Проект",
+      title: "Платформа отчётов по безопасности на железной дороге",
+      intro: "Внутренняя платформа, которая заменяет ежемесячные Excel-отчёты со множества станций: сдача, проверка и свод в одном месте. Код и данные закрыты, поэтому здесь описано только то, как она устроена.",
+      groups: [
+        {
+          title: "Отчётность",
+          items: [
+            { title: "Веб-форма", meta: "Проверка при вводе", copy: "Необычные цифры помечаются до отправки. Прошлый год закрыт от правки, а об ошибке в нём станция сообщает прямо из формы." },
+            { title: "Импорт Excel", meta: "Парсер на openpyxl", copy: "Старые отчёты с разной разметкой распознаются, показываются на проверку, затем принимаются или отклоняются." },
+            { title: "Свод", meta: "Таблицы, графики, официальный Excel", copy: "Итоги за месяц и с начала года, причины роста и выгрузка по официальному шаблону." },
+          ],
+        },
+        {
+          title: "Как устроено",
+          items: [
+            { title: "Модульное ядро", meta: "web -> forms -> core", copy: "Ядро не знает о конкретном отчёте, поэтому новый показатель добавляется как описание формы, а не как ещё одно приложение." },
+            { title: "Доступ", meta: "Роли и журнал действий", copy: "Станции, регионы и центр видят каждый свою часть, изменения записываются." },
+            { title: "Надёжность", meta: "Python / Flask / SQLite / unittest", copy: "Автотесты сверяют работу парсера с сохранёнными результатами, чтобы правка не изменила цифры незаметно." },
+          ],
+        },
+      ],
+    },
+    "project-csca": {
+      kicker: "Проект",
+      title: "CSCA Math",
+      intro: "CSCA — вступительный экзамен для учёбы в Китае. Платформа ведёт ученика от первой проверки уровня до полного пробника. Проект делали вдвоём, код закрыт, поэтому здесь описана моя часть.",
+      groups: [
+        {
+          title: "Обучение",
+          items: [
+            { title: "Стартовая диагностика", meta: "Без регистрации", copy: "Короткий тест находит слабые темы и советует, с каких уроков начать." },
+            { title: "Практика по навыкам", meta: "Проверенные шаблоны, новые варианты", copy: "Задачи собираются из шаблонов с проверенными ответами, в том числе с графиками, таблицами и гистограммами. Слабые навыки возвращаются на повторение через паузу." },
+            { title: "Второй пробник", meta: "48 вопросов / 60 минут", copy: "Второй проверенный вариант, чтобы ученик мог измерить прогресс на незнакомых вопросах." },
+          ],
+        },
+        {
+          title: "Вокруг курса",
+          items: [
+            { title: "Кабинет преподавателя", meta: "Отчёты по навыкам", copy: "Преподаватель видит, какие навыки проседают у каждого его ученика, и может отправить ссылку на нужную практику." },
+            { title: "Чат с вопросами", meta: "Ollama / локальная модель", copy: "Отвечает на вопросы о курсе в диалоге с помощью модели на нашей машине." },
+            { title: "Развёртывание", meta: "Docker / PostgreSQL / VPS", copy: "Я веду живой сайт: бэкап перед каждым обновлением, репетиция на копии базы и больше 100 автотестов." },
+          ],
+        },
+      ],
+    },
     "project-primeteens": {
       kicker: "Проект",
       title: "Бот и платформа для менторов PrimeTeens",
@@ -1473,6 +1594,52 @@ const modalContent = {
             { title: "Тәсіл", meta: "asusd-тің орнына емес, оған арналған терезе", copy: "Қосымшаның өзі құрылғыға ештеңе жазбайды: бар жұмысты asusctl мен Cardwire атқарады, сондықтан баптаулар қосымша жабық тұрса да жұмыс істейді." },
             { title: "Ашықтық", meta: "Жүйедегі әр өзгеріс көрінеді және қайтарылады", copy: "Құпиясөз сұрамас бұрын қосымша нені және не үшін өзгертетінін айтады, ал жүйе өзгерістері терезесінде әрқайсысының қайтару батырмасы бар." },
             { title: "Шығару", meta: "AppImage / Fedora COPR / Arch / 7 тіл", copy: "GitHub-тың SHA-256 тексерісімен бір басу арқылы жаңарту, тесттер, ал аударма -- бір JSON файлы." },
+          ],
+        },
+      ],
+    },
+    "project-reports": {
+      kicker: "Жоба",
+      title: "Теміржолдағы қауіпсіздік есептерінің платформасы",
+      intro: "Көптеген станциялардың ай сайынғы Excel есептерін алмастыратын ішкі платформа: тапсыру, тексеру және жиынтық бір жерде. Код пен деректер жабық, сондықтан мұнда тек оның қалай жұмыс істейтіні сипатталған.",
+      groups: [
+        {
+          title: "Есептілік",
+          items: [
+            { title: "Веб-форма", meta: "Енгізу кезінде тексеру", copy: "Әдеттен тыс сандар жібермей тұрып белгіленеді. Өткен жылдың сандары өзгертуге жабық, ал ондағы қате туралы станция сол форманың өзінен хабарлайды." },
+            { title: "Excel импорты", meta: "openpyxl негізіндегі парсер", copy: "Пішімі әртүрлі ескі есептер танылады, тексеруге көрсетіледі, содан кейін қабылданады немесе қайтарылады." },
+            { title: "Жиынтық", meta: "Кестелер, графиктер, ресми Excel", copy: "Айлық және жыл басынан бергі қорытынды, өсу себептері және ресми үлгі бойынша жүктеу." },
+          ],
+        },
+        {
+          title: "Қалай жасалған",
+          items: [
+            { title: "Модульдік ядро", meta: "web -> forms -> core", copy: "Ядро нақты есепке тәуелді емес, сондықтан жаңа көрсеткіш бөлек қосымша емес, форма сипаттамасы ретінде қосылады." },
+            { title: "Қолжетімділік", meta: "Рөлдер және әрекеттер журналы", copy: "Станциялар, өңірлер және орталық әрқайсысы өз бөлігін көреді, өзгерістер жазылып отырады." },
+            { title: "Сенімділік", meta: "Python / Flask / SQLite / unittest", copy: "Автотесттер парсер нәтижесін сақталған нәтижелермен салыстырады, сондықтан түзету сандарды байқаусызда өзгертпейді." },
+          ],
+        },
+      ],
+    },
+    "project-csca": {
+      kicker: "Жоба",
+      title: "CSCA Math",
+      intro: "CSCA — Қытайда оқуға арналған түсу емтиханы. Платформа оқушыны алғашқы деңгей тексеруінен толық сынақ емтиханына дейін жеткізеді. Жобаны екі адам жасадық, коды жабық, сондықтан мұнда менің бөлігім сипатталған.",
+      groups: [
+        {
+          title: "Оқу",
+          items: [
+            { title: "Бастапқы диагностика", meta: "Тіркелусіз", copy: "Қысқа тест әлсіз тақырыптарды тауып, қай сабақтардан бастау керегін ұсынады." },
+            { title: "Дағдылар бойынша практика", meta: "Тексерілген үлгілер, жаңа нұсқалар", copy: "Есептер жауаптары тексерілген үлгілерден құрылады, олардың ішінде графиктер, кестелер және гистограммалар бар. Әлсіз дағдылар біраз уақыттан кейін қайталауға қайтады." },
+            { title: "Екінші сынақ емтиханы", meta: "48 сұрақ / 60 минут", copy: "Оқушы ілгерілеуін бұрын көрмеген сұрақтармен өлшей алатын екінші тексерілген нұсқа." },
+          ],
+        },
+        {
+          title: "Курс айналасында",
+          items: [
+            { title: "Оқытушы кабинеті", meta: "Дағдылар бойынша есептер", copy: "Оқытушы өзіне бекітілген әр оқушының қай дағдысы әлсіз екенін көреді және қажетті практикаға сілтеме жібере алады." },
+            { title: "Сұрақ-жауап чаты", meta: "Ollama / жергілікті модель", copy: "Өз машинамызда жұмыс істейтін модель арқылы курс туралы сұрақтарға диалог түрінде жауап береді." },
+            { title: "Серверге орналастыру", meta: "Docker / PostgreSQL / VPS", copy: "Жұмыс істеп тұрған сайтты мен жүргіземін: әр жаңартудың алдында сақтық көшірме, дерекқор көшірмесінде алдын ала тексеру және 100-ден астам автотест." },
           ],
         },
       ],

@@ -150,7 +150,7 @@
         <section class="section reveal" id="projects">
           <div class="section-terminal">
             <p class="command"><span class="section-num">01</span> $ ls /projects/</p>
-            <p class="section-note" data-i18n="projects_note">8 entries -- open a card for details and links</p>
+            <p class="section-note" data-i18n="projects_note">10 entries -- open a card for details and links</p>
           </div>
           <div class="section-head">
             <p class="card-kicker" data-i18n="projects_kicker">Selected builds</p>
@@ -182,6 +182,53 @@
             </div>
             <figure class="feature-shot">
               <img src="img/shiftray-main.webp" width="1200" height="574" loading="lazy" alt="Shiftray main window in the dark and the light theme" />
+            </figure>
+          </article>
+
+          <article class="feature-card feature-research">
+            <div class="feature-shot feature-term" aria-hidden="true">
+              <pre><span class="t-prompt">$</span> tree platform/
+web/    <span class="t-dim">pages, roles, sign-in</span>
+<span class="t-dim">  |</span>
+forms/  <span class="t-dim">one description per report</span>
+<span class="t-dim">  |</span>
+core/   <span class="t-dim">versions, units, action log</span>
+
+<span class="t-prompt">$</span> station -> check -> summary -> xlsx
+<span class="t-ok">ok</span>  one place instead of a folder of files</pre>
+            </div>
+            <div class="feature-copy">
+              <div class="file-meta">
+                <p class="file-name">safety_reports.platform</p>
+                <p class="file-status">demo stage / private code</p>
+              </div>
+              <p class="project-tag" data-i18n="project_reports_tag">Internal web platform</p>
+              <h3 data-i18n="project_reports_title">Safety reporting platform for a railway</h3>
+              <p class="card-copy" data-i18n="project_reports_copy">Stations used to send monthly safety reports as Excel files that were combined by hand. The platform collects them through a web form, checks the numbers and builds the summary, charts and the official Excel file.</p>
+              <ul class="chips"><li>Python</li><li>Flask</li><li>SQLite</li><li>openpyxl</li><li>Docker</li></ul>
+              <div class="card-actions">
+                <button class="action-btn modal-trigger" type="button" data-modal="project-reports" data-i18n="project_open">open project file</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-copy">
+              <div class="file-meta">
+                <p class="file-name">csca_math.platform</p>
+                <p class="file-status">live / team of two / private code</p>
+              </div>
+              <p class="project-tag" data-i18n="project_csca_tag">EdTech platform</p>
+              <h3 data-i18n="project_csca_title">CSCA Math</h3>
+              <p class="card-copy" data-i18n="project_csca_copy">A platform that prepares students for the CSCA mathematics exam: a starting diagnostic, 20 lessons with practice and two timed mock exams of 48 questions. Built by two developers; I made the diagnostic, skill practice and review, the FAQ chat and the deployment.</p>
+              <ul class="chips"><li>Django REST</li><li>React</li><li>PostgreSQL</li><li>Docker</li><li>Ollama</li><li data-i18n="chip_live">live</li></ul>
+              <div class="card-actions">
+                <a class="action-btn action-primary" href="https://csca.31-220-92-154.sslip.io/" target="_blank" rel="noopener" data-i18n="link_live">Live site</a>
+                <button class="action-btn modal-trigger" type="button" data-modal="project-csca" data-i18n="project_open">open project file</button>
+              </div>
+            </div>
+            <figure class="feature-shot">
+              <img src="img/csca-math.webp" width="1200" height="675" loading="lazy" alt="CSCA Math home page with a sample histogram problem" />
             </figure>
           </article>
 

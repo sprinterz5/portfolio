@@ -646,6 +646,20 @@ h3 {
   border-right: 2px solid var(--line);
 }
 
+.feature-term {
+  place-items: center start;
+  background: #0b1317;
+}
+
+.feature-term pre {
+  margin: 0;
+  color: #d7e6de;
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
 .file-meta {
   display: grid;
   gap: 4px;
