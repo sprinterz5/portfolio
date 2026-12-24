@@ -1,172 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Blog | Aidar Begotayev</title>
-    <meta
-      name="description"
-      content="Aidar Begotayev's notes on computer systems: ARM vs x86, anti-cheat in Ring 0, seL4, unified memory, IBM, AMD chiplets."
-    />
-    <meta name="author" content="Aidar Begotayev" />
-    <meta name="theme-color" content="#14191b" />
-    <link rel="canonical" href="https://sprinterz5.github.io/portfolio/blog.html" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://sprinterz5.github.io/portfolio/blog.html" />
-    <meta property="og:title" content="Blog | Aidar Begotayev" />
-    <meta
-      property="og:description"
-      content="Notes on how computer systems work and what their trade-offs cost."
-    />
-    <meta property="og:image" content="https://sprinterz5.github.io/portfolio/aidar.jpg" />
-    <meta name="twitter:card" content="summary" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a1116'/%3E%3Crect x='2' y='2' width='12' height='12' fill='none' stroke='%237ce7c1' stroke-width='2'/%3E%3Crect x='5' y='5' width='2' height='2' fill='%23ff9169'/%3E%3Crect x='9' y='5' width='2' height='2' fill='%2387d8ff'/%3E%3Crect x='5' y='9' width='6' height='2' fill='%23ffd28d'/%3E%3C/svg%3E"
-    />
-    <script>
-      // Apply the saved theme before the first paint.
-      document.documentElement.classList.add("js");
-      try {
-        const saved = localStorage.getItem("portfolio-theme");
-        if (saved) document.documentElement.dataset.theme = saved;
-      } catch {}
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Press+Start+2P&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="v-1.css" />
-    <script src="v-1.js" defer></script>
-  </head>
-  <body class="blog-page">
-    <div class="pixel-frame">
-      <header class="topbar">
-        <a class="back-link" href="./" data-i18n="blog_back">&lt;- back to portfolio</a>
-        <div class="topbar-tools">
-          <div class="lang-switcher" aria-label="Language switcher">
-            <button class="lang-btn is-active" type="button" data-lang="en">EN</button>
-            <button class="lang-btn" type="button" data-lang="ru">RU</button>
-            <button class="lang-btn" type="button" data-lang="kz">KZ</button>
-          </div>
-          <button class="theme-btn" type="button" aria-label="Switch light or dark theme">
-            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
-            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
-          </button>
-        </div>
-      </header>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ru="Блог · Айдар Беготаев" data-kk="Блог · Айдар Беготаев">Blog · Aidar Begotayev</title>
+<meta name="description" content="Notes by Aidar Begotayev on how computer systems work.">
+<meta name="author" content="Aidar Begotayev">
+<link rel="canonical" href="https://sprinterz5.github.io/portfolio/blog.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sprinterz5.github.io/portfolio/blog.html">
+<meta property="og:title" content="Blog · Aidar Begotayev">
+<meta property="og:description" content="Notes by Aidar Begotayev on how computer systems work.">
+<meta property="og:image" content="https://sprinterz5.github.io/portfolio/aidar.jpg">
+<meta name="twitter:card" content="summary">
+<script>(d=>{let l,t;try{l=localStorage.getItem("portfolio-lang");t=localStorage.getItem("portfolio-theme")}catch{}l=l==="kz"?"kk":l||(navigator.language||"en").slice(0,2);d.lang=["ru","kk"].includes(l)?l:"en";d.dataset.theme=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")})(document.documentElement)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@350;450;560;650&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=32b387">
+</head>
+<body>
+<header class="wrap top"><a class="name" href="index.html"><span lang="en">Aidar Begotayev</span><span lang="ru">Айдар Беготаев</span><span lang="kk">Айдар Беготаев</span></a><a href="index.html#works"><span lang="en">All work</span><span lang="ru">Все работы</span><span lang="kk">Барлық жұмыс</span></a><span class="langs" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="kk">ҚЗ</button></span><button type="button" id="theme" aria-label="Switch theme" data-ru="Сменить тему" data-kk="Тақырыпты ауыстыру"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg></button></header>
+<main class="wrap">
+<section class="posts"><h1><span lang="en">How systems work</span><span lang="ru">Как устроены системы</span><span lang="kk">Жүйелер қалай жұмыс істейді</span></h1><p class="about"><span lang="en">I keep pulling on a thread until the causal chain closes, then look for the strongest counter-argument before I trust my own conclusion. The question is rarely "why did the winner win", it is "what did the alternative actually lose, and who paid for it".</span><span lang="ru">Я тяну за нить, пока причинная цепочка не замкнётся, а потом ищу самый сильный контраргумент, прежде чем поверить своему выводу. Вопрос обычно не «почему победитель победил», а «что на самом деле потеряла альтернатива и кто за это заплатил».</span><span lang="kk">Себеп-салдар тізбегі толық жабылғанша жіпті тарта беремін, содан кейін өз қорытындыма сенбес бұрын ең күшті қарсы дәлелді іздеймін. Сұрақ әдетте «жеңімпаз неге жеңді» емес, «балама шын мәнінде неден айырылды және оның бағасын кім төледі».</span></p><article id="arm-vs-x86"><h2><span lang="en">Why ARM, not just why not x86-64</span><span lang="ru">Почему ARM, а не просто почему не x86-64</span><span lang="kk">Неге ARM: тек x86-64 неге емес деген сұрақ емес</span></h2><p><span lang="en">"ARM is more efficient" is a conclusion, not an argument, so I went after what x86-64 actually loses: a more complex decoder for variable-length instructions and decades of legacy behaviour Intel and AMD cannot drop without breaking existing software. Then I looked for the counter-case: x86-64's real moat is exactly that software. Windows RT in 2012 could not run existing x86 desktop apps at all, and Microsoft wrote down $900M on Surface RT. Windows on ARM only became usable once x86 emulation and the chips got good enough. ARM does not win in general; it wins where x86 compatibility is not the constraint, and loses hard where it is.</span><span lang="ru">«ARM эффективнее»: это вывод, а не аргумент, поэтому я искал, что x86-64 реально теряет: более сложный декодер для команд переменной длины и десятилетия наследия, которое Intel и AMD не могут выбросить, не сломав существующие программы. Потом я искал контраргумент: настоящая защита x86-64: как раз эти программы. Windows RT в 2012 году вообще не запускала обычные x86-приложения, и Microsoft списала $900 млн на Surface RT. Windows на ARM стала пригодной, только когда эмуляция x86 и сами чипы стали достаточно хорошими. ARM не выигрывает вообще: он выигрывает там, где совместимость с x86 не ограничение, и сильно проигрывает там, где ограничение.</span><span lang="kk">«ARM тиімдірек»: бұл дәлел емес, қорытынды. Сондықтан мен x86-64 нақты неден ұтылатынын іздедім: ұзындығы әртүрлі командаларға арналған күрделірек декодер және Intel мен AMD бар бағдарламаларды бұзбай алып тастай алмайтын ондаған жылдық мұра. Содан кейін қарсы дәлелді іздедім: x86-64-тің нағыз қорғаны дәл осы бағдарламалар. 2012 жылғы Windows RT кәдімгі x86 қосымшаларын мүлде іске қоса алмады, ал Microsoft Surface RT бойынша 900 млн долларды есептен шығарды. ARM-дағы Windows x86 эмуляциясы мен чиптердің өзі жеткілікті жақсарғанда ғана қолдануға жарамды болды. ARM жалпы жеңбейді: x86 үйлесімділігі шектеу болмайтын жерде жеңеді, ал шектеу болатын жерде қатты ұтылады.</span></p></article><article id="anticheat-ring0"><h2><span lang="en">Why anti-cheat lives in Ring 0: and what that costs everyone else</span><span lang="ru">Почему античит живёт в Ring 0 и чего это стоит остальным</span><span lang="kk">Неге античит Ring 0-де жұмыс істейді және оның бағасын кім төлейді</span></h2><p><span lang="en">I didn't accept "anti-cheat just needs kernel access" at face value, so I looked at what user-space anti-cheat actually can't see: cheats that hook below the OS's own visibility. That gap is why Vanguard-style anti-cheat runs in Ring 0, why a single bug there is a whole-system vulnerability and not a game bug, and why a user-space emulator like Prism can't run a kernel-mode x64 driver at all. The part I kept circling back to: studios get a real security win, and every player on that machine inherits a kernel-level attack surface they never agreed to.</span><span lang="ru">Я не принял на веру «античиту просто нужен доступ к ядру» и проверил, чего античит в пространстве пользователя не видит: читы, которые цепляются ниже того, что видит сама ОС. Из-за этого пробела античиты вроде Vanguard работают в Ring 0, одна ошибка там: уязвимость всей системы, а не баг игры, а эмулятор уровня пользователя вроде Prism вообще не может запустить x64-драйвер ядра. К чему я всё время возвращался: студии получают реальный выигрыш в защите, а каждый игрок на этом компьютере получает поверхность атаки на уровне ядра, на которую не соглашался.</span><span lang="kk">«Античитке жай ғана ядроға қолжетімділік керек» деген сөзді дайын күйінде қабылдамадым, сондықтан пайдаланушы кеңістігіндегі античит нені көре алмайтынын тексердім: ОЖ-ның өзі көретін деңгейден төмен ілінетін читтерді. Дәл осы олқылыққа байланысты Vanguard сияқты античиттер Ring 0-де жұмыс істейді, сол жердегі бір қате ойынның емес, бүкіл жүйенің осалдығына айналады, ал Prism сияқты пайдаланушы деңгейіндегі эмулятор ядроның x64 драйверін мүлде іске қоса алмайды. Мені ойландырған нәрсе: студиялар қорғаныс жағынан нақты ұтады, ал сол компьютердегі әрбір ойыншы өзі келіспеген ядро деңгейіндегі шабуыл бетін алады.</span></p></article><article id="sel4"><h2><span lang="en">seL4: proof over testing, and what that actually costs</span><span lang="ru">seL4: доказательство вместо тестов и его настоящая цена</span><span lang="kk">seL4: тестілеудің орнына дәлелдеу және оның нақты бағасы</span></h2><p><span lang="en">The obvious alternative to formal verification is what everyone already does: test until nothing breaks: so I wanted to know what that approach can never claim: that no untested input exists. seL4 is formally verified, mathematically proven correct against its spec, not just battle-tested. What I keep chewing on is the price of that guarantee: every line has to be provably correct, which is why almost nothing outside safety-critical systems gets built this way. Proof doesn't scale the way "ship and patch" does.</span><span lang="ru">Очевидная альтернатива формальной верификации: то, что делают все: тестировать, пока ничего не ломается. Поэтому мне было интересно, чего этот подход никогда не может утверждать: что непроверенных входных данных не существует. seL4 формально верифицирован, его корректность относительно спецификации доказана математически, а не просто проверена в бою. Думаю я о цене этой гарантии: каждая строка должна быть доказуемо верной, поэтому вне критичных к безопасности систем так почти ничего не строят. Доказательство не масштабируется так, как «выпусти и допатчи».</span><span lang="kk">Формалды верификацияның айқын баламасы: барлығы жасайтын нәрсе: ештеңе бұзылмағанша тестілеу. Сондықтан бұл тәсіл ешқашан айта алмайтын нәрсені білгім келді: тексерілмеген кіріс деректері жоқ деп. seL4 формалды түрде верификацияланған, яғни оның спецификацияға сәйкестігі жай ғана сынақтан өтпей, математикалық тұрғыда дәлелденген. Мені ойландыратыны: осы кепілдіктің бағасы: әр жолдың дұрыстығы дәлелденуі керек, сондықтан қауіпсіздігі аса маңызды жүйелерден тыс жерде бұлай сирек жасалады. Дәлелдеу «шығар да кейін түзет» тәсілі сияқты масштабталмайды.</span></p></article><article id="unified-memory"><h2><span lang="en">Unified memory's real trade: performance-per-watt for upgradability</span><span lang="ru">Настоящий размен unified memory: производительность на ватт против апгрейда</span><span lang="kk">Unified memory: ватт үшін өнімділік пен жаңарту мүмкіндігі арасындағы таңдау</span></h2><p><span lang="en">The usual PC design gives the CPU and the discrete GPU separate memory and copies data between them over PCIe. Apple's M-series puts the CPU and GPU on one shared pool of memory in the same package, so both read the same data without the copy. I don't think that's a free win: the same soldered, shared memory that makes it efficient is also why you can't upgrade the RAM later. Performance-per-watt and right-to-repair point in opposite directions, and Apple picked one.</span><span lang="ru">В обычном ПК у процессора и дискретной видеокарты своя память, и данные копируются между ними по PCIe. В Apple M-серии процессор и видеоядро сидят на одном общем пуле памяти в одном корпусе, и оба читают одни и те же данные без копирования. Не думаю, что это бесплатный выигрыш: та же распаянная общая память, которая даёт эффективность,: причина, почему память нельзя нарастить потом. Производительность на ватт и право на ремонт смотрят в разные стороны, и Apple выбрала одно.</span><span lang="kk">Әдеттегі ДК-де процессор мен дискретті бейнекартаның жады бөлек, ал деректер олардың арасында PCIe арқылы көшіріледі. Apple M-сериясында процессор мен бейнеядро бір корпустағы ортақ жадты пайдаланады, сондықтан екеуі де бір деректі көшірусіз оқиды. Бұл тегін ұтыс деп ойламаймын: тиімділік беретін сол дәнекерленген ортақ жад кейін жадты ұлғайтуға мүмкіндік бермейді. Ватт үшін өнімділік пен жөндеу құқығы қарама-қарсы бағытқа қарайды, ал Apple біреуін таңдады.</span></p></article><article id="ibm"><h2><span lang="en">Why IBM walked out of the race it started</span><span lang="ru">Почему IBM ушла из гонки, которую сама начала</span><span lang="kk">Неге IBM өзі бастаған жарыстан шықты</span></h2><p><span lang="en">IBM basically invented the commercial computer industry, then sold its PC business to Lenovo in 2005 and its x86 server line in 2014, and kept pushing into mainframes, Power, and later services and quantum instead of fighting for the commodity market it created. I wanted to know why a company retreats from a race it's still winning on name alone: commodity x86 hardware was collapsing into razor-thin margins as everyone converged on the same components, while mainframes stayed a small, high-margin niche competitors couldn't easily enter. It reads less like losing and more like choosing depth over share: though it also meant giving up the mindshare that comes with being in every consumer's hands.</span><span lang="ru">IBM по сути создала коммерческую компьютерную индустрию, а потом продала бизнес ПК компании Lenovo в 2005 году и x86-серверы в 2014-м, и ушла в мейнфреймы, Power, а позже в сервисы и квантовые вычисления вместо борьбы за массовый рынок, который сама создала. Мне было интересно, почему компания уходит из гонки, в которой всё ещё выигрывает хотя бы именем: массовое x86-железо скатывалось в мизерную маржу, потому что все перешли на одинаковые компоненты, а мейнфреймы оставались маленькой, но очень прибыльной нишей, куда конкурентам трудно зайти. Это похоже не на поражение, а на выбор глубины вместо доли рынка: хотя это значило и отказ от узнаваемости, которая приходит, когда ты в руках у каждого покупателя.</span><span lang="kk">IBM коммерциялық компьютер индустриясын іс жүзінде өзі құрды, бірақ 2005 жылы ДК бизнесін, ал 2014 жылы x86 серверлерін Lenovo-ға сатты да, өзі жасаған жаппай нарық үшін күресудің орнына мейнфреймдерге, Power-ге, кейін сервистер мен кванттық есептеулерге бет бұрды. Атымен ғана болса да әлі жеңіп жүрген жарыстан компанияның неге кететінін білгім келді: барлығы бірдей компоненттерге көшкен сайын жаппай x86 жабдығының маржасы өте аз болып қалды, ал мейнфреймдер бәсекелестер оңай кіре алмайтын шағын, бірақ өте табысты тауаша болып қала берді. Бұл жеңілістен гөрі нарық үлесінің орнына тереңдікті таңдауға ұқсайды: бірақ бұл әр тұтынушының қолында болудан келетін танымалдықтан бас тартуды да білдірді.</span></p></article><article id="amd-chiplets"><h2><span lang="en">AMD's chiplet bet vs. Intel stuck on 14nm</span><span lang="ru">Ставка AMD на чиплеты против Intel, застрявшей на 14 нм</span><span lang="kk">AMD чиплеттерге бәс тікті, Intel 14 нм-де тұрып қалды</span></h2><p><span lang="en">AMD was nearly bankrupt after the Bulldozer years and had already spun its fabs off into GlobalFoundries. It launched Zen in 2017, then with Zen 2 in 2019 split the CPU into chiplets built on TSMC's 7nm process, while Intel kept re-spinning 14nm for years after its 10nm node slipped. I wanted to know how much of this was AMD's design being smarter versus Intel's manufacturing failing to deliver, and I think it's mostly the second: a better design wouldn't have mattered without TSMC shipping smaller nodes on schedule. Chiplets aren't free either: splitting the die adds interconnect latency across Infinity Fabric that a monolithic die never pays.</span><span lang="ru">После лет Bulldozer AMD была на грани банкротства и уже выделила свои фабрики в GlobalFoundries. В 2017 году она выпустила Zen, а в 2019-м с Zen 2 разделила процессор на чиплеты на 7-нм техпроцессе TSMC, пока Intel годами перевыпускала 14 нм после срыва 10 нм. Мне было интересно, сколько здесь от умного дизайна AMD, а сколько от провала производства Intel, и я думаю, что в основном второе: лучший дизайн не помог бы, если бы TSMC не выпускала меньшие техпроцессы вовремя. Чиплеты тоже не бесплатны: разделение кристалла добавляет задержку на Infinity Fabric, которой у монолитного кристалла нет.</span><span lang="kk">Bulldozer жылдарынан кейін AMD банкроттыққа жақын болды және өз зауыттарын GlobalFoundries-ке бөліп шығарып үлгерген еді. Ол 2017 жылы Zen-ді шығарды, ал 2019 жылы Zen 2-де процессорды TSMC-нің 7 нм техпроцесіндегі чиплеттерге бөлді. Ал Intel 10 нм кешіккеннен кейін бірнеше жыл бойы 14 нм-ді қайта-қайта шығарды. Мұның қаншасы AMD дизайнының ақылдылығы, ал қаншасы Intel өндірісінің сәтсіздігі екенін білгім келді. Менің ойымша, көбі екіншісі: TSMC кішірек техпроцестерді уақытында шығармағанда, жақсы дизайн да көмектеспес еді. Чиплеттер де тегін емес: кристалды бөлу Infinity Fabric арқылы монолитті кристалда болмайтын кідіріс қосады.</span></p></article><p class="stack"><a href="index.html"><span lang="en">Back to the home page</span><span lang="ru">На главную</span><span lang="kk">Басты бетке</span></a></p></section>
+</main>
+<script src="site.js?v=f86b78"></script>
 
-      <main>
-        <section class="section blog-head">
-          <div class="section-terminal">
-            <p class="command">$ cat /blog/</p>
-            <p class="section-note" data-i18n="deepdives_note">6 entries -- personal notes, not coursework</p>
-          </div>
-
-          <div class="section-head">
-            <p class="card-kicker" data-i18n="blog_kicker">Blog</p>
-            <h1 class="blog-title" data-i18n="deepdives_title">Systems questions I keep coming back to.</h1>
-            <p class="section-intro" data-i18n="deepdives_intro">
-              I keep pulling on a thread until the causal chain closes, then
-              look for the strongest counter-argument before I trust my own
-              conclusion. The question is rarely "why did the winner win", it
-              is "what did the alternative actually lose, and who paid for it".
-            </p>
-          </div>
-
-          <ol class="toc">
-            <li><a class="toc-link" href="#arm-vs-x86" data-i18n="deepdive_one_title">Why ARM, not just why not x86-64</a></li>
-            <li><a class="toc-link" href="#anticheat-ring0" data-i18n="deepdive_two_title">Why anti-cheat lives in Ring 0 -- and what that costs everyone else</a></li>
-            <li><a class="toc-link" href="#sel4" data-i18n="deepdive_three_title">seL4: proof over testing, and what that actually costs</a></li>
-            <li><a class="toc-link" href="#unified-memory" data-i18n="deepdive_four_title">Unified memory's real trade: performance-per-watt for upgradability</a></li>
-            <li><a class="toc-link" href="#ibm" data-i18n="deepdive_five_title">Why IBM walked out of the race it started</a></li>
-            <li><a class="toc-link" href="#amd-chiplets" data-i18n="deepdive_six_title">AMD's chiplet bet vs. Intel stuck on 14nm</a></li>
-          </ol>
-        </section>
-
-        <section class="post-list">
-          <article class="panel post" id="arm-vs-x86">
-            <div class="file-meta">
-              <p class="file-name">x86_vs_arm.compare</p>
-              <p class="file-status">isa trade-offs / not just "arm won"</p>
-            </div>
-            <h2 class="post-title" data-i18n="deepdive_one_title">Why ARM, not just why not x86-64</h2>
-            <p data-i18n="deepdive_one_copy">
-              "ARM is more efficient" is a conclusion, not an argument, so I went after what x86-64 actually loses: a more complex decoder for variable-length instructions and decades of legacy behaviour Intel and AMD cannot drop without breaking existing software. Then I looked for the counter-case: x86-64's real moat is exactly that software. Windows RT in 2012 could not run existing x86 desktop apps at all, and Microsoft wrote down $900M on Surface RT. Windows on ARM only became usable once x86 emulation and the chips got good enough. ARM does not win in general; it wins where x86 compatibility is not the constraint, and loses hard where it is.
-            </p>
-          </article>
-
-          <article class="panel post" id="anticheat-ring0">
-            <div class="file-meta">
-              <p class="file-name">anticheat.ring0</p>
-              <p class="file-status">kernel boundaries / who pays for it</p>
-            </div>
-            <h2 class="post-title" data-i18n="deepdive_two_title">Why anti-cheat lives in Ring 0 -- and what that costs everyone else</h2>
-            <p data-i18n="deepdive_two_copy">
-              I didn't accept "anti-cheat just needs kernel access" at face value, so I looked at what user-space anti-cheat actually can't see: cheats that hook below the OS's own visibility. That gap is why Vanguard-style anti-cheat runs in Ring 0, why a single bug there is a whole-system vulnerability and not a game bug, and why a user-space emulator like Prism can't run a kernel-mode x64 driver at all. The part I kept circling back to: studios get a real security win, and every player on that machine inherits a kernel-level attack surface they never agreed to.
-            </p>
-          </article>
-
-          <article class="panel post" id="sel4">
-            <div class="file-meta">
-              <p class="file-name">sel4.verified</p>
-              <p class="file-status">proof vs. testing / what proof costs</p>
-            </div>
-            <h2 class="post-title" data-i18n="deepdive_three_title">seL4: proof over testing, and what that actually costs</h2>
-            <p data-i18n="deepdive_three_copy">
-              The obvious alternative to formal verification is what everyone already does -- test until nothing breaks -- so I wanted to know what that approach can never claim: that no untested input exists. seL4 is formally verified, mathematically proven correct against its spec, not just battle-tested. What I keep chewing on is the price of that guarantee: every line has to be provably correct, which is why almost nothing outside safety-critical systems gets built this way. Proof doesn't scale the way "ship and patch" does.
-            </p>
-          </article>
-
-          <article class="panel post" id="unified-memory">
-            <div class="file-meta">
-              <p class="file-name">apple_silicon.memory</p>
-              <p class="file-status">efficiency vs. upgradability</p>
-            </div>
-            <h2 class="post-title" data-i18n="deepdive_four_title">Unified memory's real trade: performance-per-watt for upgradability</h2>
-            <p data-i18n="deepdive_four_copy">
-              The usual PC design gives the CPU and the discrete GPU separate memory and copies data between them over PCIe. Apple's M-series puts the CPU and GPU on one shared pool of memory in the same package, so both read the same data without the copy. I don't think that's a free win: the same soldered, shared memory that makes it efficient is also why you can't upgrade the RAM later. Performance-per-watt and right-to-repair point in opposite directions, and Apple picked one.
-            </p>
-          </article>
-
-          <article class="panel post" id="ibm">
-            <div class="file-meta">
-              <p class="file-name">ibm.retreat</p>
-              <p class="file-status">competitive strategy / depth over share</p>
-            </div>
-            <h2 class="post-title" data-i18n="deepdive_five_title">Why IBM walked out of the race it started</h2>
-            <p data-i18n="deepdive_five_copy">
-              IBM basically invented the commercial computer industry, then sold its PC business to Lenovo in 2005 and its x86 server line in 2014, and kept pushing into mainframes, Power, and later services and quantum instead of fighting for the commodity market it created. I wanted to know why a company retreats from a race it's still winning on name alone: commodity x86 hardware was collapsing into razor-thin margins as everyone converged on the same components, while mainframes stayed a small, high-margin niche competitors couldn't easily enter. It reads less like losing and more like choosing depth over share -- though it also meant giving up the mindshare that comes with being in every consumer's hands.
-            </p>
-          </article>
-
-          <article class="panel post" id="amd-chiplets">
-            <div class="file-meta">
-              <p class="file-name">amd_zen.revolution</p>
-              <p class="file-status">manufacturing bet vs. process stall</p>
-            </div>
-            <h2 class="post-title" data-i18n="deepdive_six_title">AMD's chiplet bet vs. Intel stuck on 14nm</h2>
-            <p data-i18n="deepdive_six_copy">
-              AMD was nearly bankrupt after the Bulldozer years and had already spun its fabs off into GlobalFoundries. It launched Zen in 2017, then with Zen 2 in 2019 split the CPU into chiplets built on TSMC's 7nm process, while Intel kept re-spinning 14nm for years after its 10nm node slipped. I wanted to know how much of this was AMD's design being smarter versus Intel's manufacturing failing to deliver, and I think it's mostly the second: a better design wouldn't have mattered without TSMC shipping smaller nodes on schedule. Chiplets aren't free either: splitting the die adds interconnect latency across Infinity Fabric that a monolithic die never pays.
-            </p>
-          </article>
-        </section>
-
-        <footer class="site-footer" id="contact">
-          <div class="footer-block">
-            <p class="command">$ contact --list</p>
-            <p class="footer-copy" data-i18n="footer_one">Open to internships, research and project work.</p>
-          </div>
-          <div class="contact-row">
-            <a class="contact-link" href="https://github.com/sprinterz5" target="_blank" rel="noopener">GitHub</a>
-            <a class="contact-link" href="https://www.linkedin.com/in/aidar-begotayev-918369239/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="contact-link" href="mailto:begotayeva@coventry.ac.uk">begotayeva@coventry.ac.uk</a>
-            <a class="contact-link" href="CV.pdf" target="_blank" rel="noopener" data-i18n="contact_cv">CV (PDF)</a>
-          </div>
-        </footer>
-      </main>
-    </div>
-  </body>
+</body>
 </html>
