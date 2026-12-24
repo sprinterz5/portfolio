@@ -822,7 +822,7 @@ const modalContent = {
           title: "Around the course",
           items: [
             { title: "Teacher view", meta: "Skill reports", copy: "A teacher sees which skills each assigned student struggles with and can share a link to focused practice." },
-            { title: "FAQ chat", meta: "Ollama / local model", copy: "Answers questions about the course in a conversation, using a model that runs on our own machine." },
+            { title: "FAQ chat", meta: "Ollama / local model", copy: "A conversational assistant for course questions, built to work with a local model instead of an outside AI service." },
             { title: "Deployment", meta: "Docker / PostgreSQL / VPS", copy: "I run the live site: backups before each update, a rehearsal on a copy of the database and 100+ automated tests." },
           ],
         },
@@ -1230,7 +1230,7 @@ const modalContent = {
           title: "Вокруг курса",
           items: [
             { title: "Кабинет преподавателя", meta: "Отчёты по навыкам", copy: "Преподаватель видит, какие навыки проседают у каждого его ученика, и может отправить ссылку на нужную практику." },
-            { title: "Чат с вопросами", meta: "Ollama / локальная модель", copy: "Отвечает на вопросы о курсе в диалоге с помощью модели на нашей машине." },
+            { title: "Чат с вопросами", meta: "Ollama / локальная модель", copy: "Помощник, который отвечает на вопросы о курсе в диалоге. Рассчитан на локальную модель, без внешнего AI-сервиса." },
             { title: "Развёртывание", meta: "Docker / PostgreSQL / VPS", copy: "Я веду живой сайт: бэкап перед каждым обновлением, репетиция на копии базы и больше 100 автотестов." },
           ],
         },
@@ -1638,7 +1638,7 @@ const modalContent = {
           title: "Курс айналасында",
           items: [
             { title: "Оқытушы кабинеті", meta: "Дағдылар бойынша есептер", copy: "Оқытушы өзіне бекітілген әр оқушының қай дағдысы әлсіз екенін көреді және қажетті практикаға сілтеме жібере алады." },
-            { title: "Сұрақ-жауап чаты", meta: "Ollama / жергілікті модель", copy: "Өз машинамызда жұмыс істейтін модель арқылы курс туралы сұрақтарға диалог түрінде жауап береді." },
+            { title: "Сұрақ-жауап чаты", meta: "Ollama / жергілікті модель", copy: "Курс туралы сұрақтарға диалог түрінде жауап беретін көмекші. Сыртқы AI-сервиссіз, жергілікті модельмен жұмыс істеуге арналған." },
             { title: "Серверге орналастыру", meta: "Docker / PostgreSQL / VPS", copy: "Жұмыс істеп тұрған сайтты мен жүргіземін: әр жаңартудың алдында сақтық көшірме, дерекқор көшірмесінде алдын ала тексеру және 100-ден астам автотест." },
           ],
         },
