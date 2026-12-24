@@ -21,6 +21,30 @@ const translations = {
     projects_kicker: "Selected builds",
     projects_title: "Projects behind the signal.",
     project_open: "open project file",
+    points_elibra_1:
+      "Students take books out themselves: they scan the book and their reader code, and the site does the rest in eLibra.",
+    points_elibra_2:
+      "The AI Librarian answers in Russian and English and shows copies that are on the shelf now.",
+    points_elibra_3:
+      "In daily use at the university. Event registration here replaced Microsoft Forms.",
+    points_shiftray_1:
+      "Writes no hardware files itself: asusctl and Cardwire do that work, so settings hold with the app closed.",
+    points_shiftray_2:
+      "Lists every system change before asking for a password, and each one can be undone.",
+    points_shiftray_3:
+      "Updates in one click after checking the file's SHA-256.",
+    points_csca_1:
+      "Problems are built from templates with verified answers, including graphs and tables.",
+    points_csca_2:
+      "Weak skills come back for review after a pause, and a teacher sees who struggles with what.",
+    points_csca_3:
+      "I run the live site: backups before each update and 100+ automated tests.",
+    points_rooms_1:
+      "The database itself refuses overlapping bookings: none got through in a test of 384 simultaneous requests.",
+    points_rooms_2:
+      "If a room is taken, the site suggests similar free ones.",
+    points_rooms_3:
+      "Sign-in by emailed code, with no passwords.",
     project_shiftray_tag: "Open source / Linux",
     project_shiftray_title: "Shiftray",
     project_shiftray_copy:
@@ -60,7 +84,7 @@ const translations = {
     project_debounce_tag: "Builder Story",
     project_debounce_title: "Tea-damaged keyboard -> ghost-key filter",
     project_debounce_copy:
-      "Tea shorted my friend's keyboard matrix: one press fired two scan codes. I logged the bursts, mapped which keys ghost which, and wrote a global hook that drops the ghosts. For pairs the signal can't tell apart, Caps Lock picks the second key.",
+      "Tea shorted a friend's keyboard, so one press fired two keys. I mapped which keys ghost which and wrote a filter that drops the extra ones.",
     project_three_tag: "Research",
     project_three_title: "Spatial Factors of Housing Prices in Astana",
     project_three_copy:
@@ -229,6 +253,30 @@ const translations = {
     projects_kicker: "Избранные проекты",
     projects_title: "Проекты за цифрами.",
     project_open: "открыть проект",
+    points_elibra_1:
+      "Студенты сами оформляют выдачу: сканируют книгу и читательский код, остальное сайт делает в eLibra.",
+    points_elibra_2:
+      "AI-библиотекарь отвечает на русском и английском и показывает книги, которые сейчас есть на полке.",
+    points_elibra_3:
+      "Университет пользуется сайтом каждый день. Запись на мероприятия здесь заменила Microsoft Forms.",
+    points_shiftray_1:
+      "Сам не пишет в файлы железа: это делают asusctl и Cardwire, поэтому настройки держатся и при закрытом приложении.",
+    points_shiftray_2:
+      "Перед запросом пароля показывает каждое изменение в системе, и любое можно отменить.",
+    points_shiftray_3:
+      "Обновляется в один клик после проверки SHA-256 файла.",
+    points_csca_1:
+      "Задачи собираются из шаблонов с проверенными ответами, в том числе с графиками и таблицами.",
+    points_csca_2:
+      "Слабые темы возвращаются на повторение, а учитель видит, что кому не даётся.",
+    points_csca_3:
+      "Я веду живой сайт: копии перед каждым обновлением и больше 100 автотестов.",
+    points_rooms_1:
+      "База сама не принимает пересекающиеся брони: в тесте на 384 одновременных запроса не прошла ни одна.",
+    points_rooms_2:
+      "Если комната занята, сайт предлагает похожие свободные.",
+    points_rooms_3:
+      "Вход по коду из письма, без паролей.",
     project_shiftray_tag: "Open source / Linux",
     project_shiftray_title: "Shiftray",
     project_shiftray_copy:
@@ -269,7 +317,7 @@ const translations = {
     project_debounce_title:
       "Залитая чаем клавиатура -> фильтр призрачных нажатий",
     project_debounce_copy:
-      "Чай замкнул матрицу клавиатуры друга: одно нажатие давало два сканкода. Я записал эти пачки, составил карту, какая клавиша даёт какой призрак, и написал глобальный хук, который глушит призраков. Для пар, которые по сигналу не различить, вторую клавишу выбирает Caps Lock.",
+      "Чай замкнул клавиатуру друга, и одно нажатие давало две буквы. Я выяснил, какие клавиши путаются, и написал фильтр, который убирает лишние.",
     project_three_tag: "Исследование",
     project_three_title: "Пространственные факторы цен на жильё в Астане",
     project_three_copy:
@@ -441,6 +489,30 @@ const translations = {
     projects_kicker: "Таңдаулы жобалар",
     projects_title: "Сандардың артындағы жобалар.",
     project_open: "жобаны ашу",
+    points_elibra_1:
+      "Студенттер кітапты өздері рәсімдейді: кітап пен оқырман кодын сканерлейді, қалғанын сайт eLibra-да орындайды.",
+    points_elibra_2:
+      "AI кітапханашы орыс және ағылшын тілдерінде жауап беріп, қазір сөреде бар кітаптарды көрсетеді.",
+    points_elibra_3:
+      "Университет сайтты күн сайын пайдаланады. Іс-шараларға тіркелу Microsoft Forms-ты алмастырды.",
+    points_shiftray_1:
+      "Жабдық файлдарына өзі жазбайды: мұны asusctl мен Cardwire орындайды, сондықтан баптаулар қосымша жабық кезде де сақталады.",
+    points_shiftray_2:
+      "Құпиясөз сұрамас бұрын жүйедегі әр өзгерісті көрсетеді, кез келгенін қайтаруға болады.",
+    points_shiftray_3:
+      "Файлдың SHA-256 сомасын тексергеннен кейін бір рет басу арқылы жаңарады.",
+    points_csca_1:
+      "Есептер жауаптары тексерілген үлгілерден құралады, соның ішінде графиктер мен кестелер бар.",
+    points_csca_2:
+      "Әлсіз тақырыптар қайталауға қайта келеді, ал мұғалім кімге не қиын екенін көреді.",
+    points_csca_3:
+      "Жұмыс істеп тұрған сайтты мен жүргіземін: әр жаңарту алдында сақтық көшірме және 100-ден астам автотест.",
+    points_rooms_1:
+      "Дерекқордың өзі қабаттасатын брондарды қабылдамайды: бір мезгілдегі 384 сұраумен жасалған сынақта біреуі де өтпеді.",
+    points_rooms_2:
+      "Бөлме бос болмаса, сайт ұқсас бос бөлмелерді ұсынады.",
+    points_rooms_3:
+      "Хаттағы код арқылы кіру, құпиясөз жоқ.",
     project_shiftray_tag: "Open source / Linux",
     project_shiftray_title: "Shiftray",
     project_shiftray_copy:
@@ -482,7 +554,7 @@ const translations = {
     project_debounce_title:
       "Шай төгілген пернетақта -> жалған басуларды сүзгі",
     project_debounce_copy:
-      "Шай досымның пернетақта матрицасын тұйықтап тастады: бір басу екі сканкод берді. Мен осы топтарды жазып алып, қай перне қандай жалған сигнал беретінінің картасын жасадым да, оларды өшіретін глобал хук жаздым. Сигнал бойынша ажыратуға болмайтын жұптарда екінші пернені Caps Lock таңдайды.",
+      "Шай досымның пернетақтасын тұйықтап, бір басу екі әріп шығаратын болды. Қай пернелер шатасатынын анықтап, артығын алып тастайтын сүзгі жаздым.",
     project_three_tag: "Зерттеу",
     project_three_title:
       "Астанадағы тұрғын үй бағасының кеңістіктік факторлары",

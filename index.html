@@ -9,7 +9,7 @@
       content="Aidar Begotayev, CS with AI student in Astana. Builds backend systems, Linux tools for real hardware and AI workflows: Shiftray, PrimeTeens mentor platform, library automation. 1st place at BiCAP out of 200 teams."
     />
     <meta name="author" content="Aidar Begotayev" />
-    <meta name="theme-color" content="#0a1116" />
+    <meta name="theme-color" content="#14191b" />
     <link rel="canonical" href="https://sprinterz5.github.io/portfolio/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sprinterz5.github.io/portfolio/" />
@@ -160,8 +160,35 @@
           <article class="feature-card">
             <div class="feature-copy">
               <div class="file-meta">
+                <p class="file-name">library.platform</p>
+                <p class="file-status">live / in daily use</p>
+                <span class="project-date">2025-12 .. now</span>
+              </div>
+              <p class="project-tag" data-i18n="project_one_tag">Library Automation Intern</p>
+              <h3 data-i18n="project_one_title">Coventry Kazakhstan library platform</h3>
+              <p class="card-copy" data-i18n="project_one_copy">The library's live website: QR self-service book issuance through eLibra, event registration, admin pages and an AI Librarian chat that answers from the catalog, rules and site content.</p>
+              <ul class="points"><li data-i18n="points_elibra_1">Students take books out themselves: they scan the book and their reader code, and the site does the rest in eLibra.</li><li data-i18n="points_elibra_2">The AI Librarian answers in Russian and English and shows copies that are on the shelf now.</li><li data-i18n="points_elibra_3">In daily use at the university. Event registration here replaced Microsoft Forms.</li></ul>
+              <ul class="chips"><li>FastAPI</li><li>Playwright RPA</li><li>Pinecone</li><li>Ollama</li><li data-i18n="chip_live">live</li></ul>
+              <div class="card-actions">
+                  <a class="action-btn action-primary" href="https://library.coventry.edu.kz/" target="_blank" rel="noopener" data-i18n="link_live">Live site</a>
+                  <button class="action-btn modal-trigger" type="button" data-modal="project-elibra" data-i18n="project_open">open project file</button>
+                  <a class="action-btn" href="https://github.com/sprinterz5/library-qr" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <figure class="feature-shot">
+              <img src="img/library-site.webp" width="1200" height="517" loading="lazy" alt="Coventry University Kazakhstan library website" />
+            </figure>
+          </article>
+
+          <article class="feature-card feature-research">
+            <figure class="feature-shot">
+              <img src="img/shiftray-main.webp" width="1200" height="574" loading="lazy" alt="Shiftray main window in the dark and the light theme" />
+            </figure>
+            <div class="feature-copy">
+              <div class="file-meta">
                 <p class="file-name">shiftray.app</p>
                 <p class="file-status">v0.15 / GPL-3.0 / fedora copr / arch / appimage</p>
+                <span class="project-date">2026-10 .. now</span>
               </div>
               <p class="project-tag" data-i18n="project_shiftray_tag">Open source / Linux</p>
               <h3 data-i18n="project_shiftray_title">Shiftray</h3>
@@ -171,6 +198,7 @@
                 keys in one small window. Released as an AppImage and as
                 Fedora and Arch packages, translated into 7 languages.
               </p>
+              <ul class="points"><li data-i18n="points_shiftray_1">Writes no hardware files itself: asusctl and Cardwire do that work, so settings hold with the app closed.</li><li data-i18n="points_shiftray_2">Lists every system change before asking for a password, and each one can be undone.</li><li data-i18n="points_shiftray_3">Updates in one click after checking the file's SHA-256.</li></ul>
               <ul class="chips">
                 <li>Python</li><li>PySide6 / Qt</li><li>asusctl</li><li>Cardwire</li><li>RPM / AUR</li>
               </ul>
@@ -180,36 +208,6 @@
                 <button class="action-btn modal-trigger" type="button" data-modal="project-shiftray" data-i18n="project_open">open project file</button>
               </div>
             </div>
-            <figure class="feature-shot">
-              <img src="img/shiftray-main.webp" width="1200" height="574" loading="lazy" alt="Shiftray main window in the dark and the light theme" />
-            </figure>
-          </article>
-
-          <article class="feature-card feature-research">
-            <div class="feature-shot feature-term" aria-hidden="true">
-              <pre><span class="t-prompt">$</span> tree platform/
-web/    <span class="t-dim">pages, roles, sign-in</span>
-<span class="t-dim">  |</span>
-forms/  <span class="t-dim">one description per report</span>
-<span class="t-dim">  |</span>
-core/   <span class="t-dim">versions, units, action log</span>
-
-<span class="t-prompt">$</span> station -> check -> summary -> xlsx
-<span class="t-ok">ok</span>  one place instead of a folder of files</pre>
-            </div>
-            <div class="feature-copy">
-              <div class="file-meta">
-                <p class="file-name">safety_reports.platform</p>
-                <p class="file-status">demo stage / private code</p>
-              </div>
-              <p class="project-tag" data-i18n="project_reports_tag">Internal web platform</p>
-              <h3 data-i18n="project_reports_title">Safety reporting platform for a railway</h3>
-              <p class="card-copy" data-i18n="project_reports_copy">Stations used to send monthly safety reports as Excel files that were combined by hand. The platform collects them through a web form, checks the numbers and builds the summary, charts and the official Excel file.</p>
-              <ul class="chips"><li>Python</li><li>Flask</li><li>SQLite</li><li>openpyxl</li><li>Docker</li></ul>
-              <div class="card-actions">
-                <button class="action-btn modal-trigger" type="button" data-modal="project-reports" data-i18n="project_open">open project file</button>
-              </div>
-            </div>
           </article>
 
           <article class="feature-card">
@@ -217,10 +215,12 @@ core/   <span class="t-dim">versions, units, action log</span>
               <div class="file-meta">
                 <p class="file-name">csca_math.platform</p>
                 <p class="file-status">live / team of two / private code</p>
+                <span class="project-date">2026-11 .. now</span>
               </div>
               <p class="project-tag" data-i18n="project_csca_tag">EdTech platform</p>
               <h3 data-i18n="project_csca_title">CSCA Math</h3>
               <p class="card-copy" data-i18n="project_csca_copy">A platform that prepares students for the CSCA mathematics exam: a starting diagnostic, 20 lessons with practice and two timed mock exams of 48 questions. Built by two developers; I made the diagnostic, skill practice and review, the FAQ chat and the deployment.</p>
+              <ul class="points"><li data-i18n="points_csca_1">Problems are built from templates with verified answers, including graphs and tables.</li><li data-i18n="points_csca_2">Weak skills come back for review after a pause, and a teacher sees who struggles with what.</li><li data-i18n="points_csca_3">I run the live site: backups before each update and 100+ automated tests.</li></ul>
               <ul class="chips"><li>Django REST</li><li>React</li><li>PostgreSQL</li><li>Docker</li><li>Ollama</li><li data-i18n="chip_live">live</li></ul>
               <div class="card-actions">
                 <a class="action-btn action-primary" href="https://csca.31-220-92-154.sslip.io/" target="_blank" rel="noopener" data-i18n="link_live">Live site</a>
@@ -240,10 +240,12 @@ core/   <span class="t-dim">versions, units, action log</span>
               <div class="file-meta">
                 <p class="file-name">rooms.booking</p>
                 <p class="file-status">live / trial address</p>
+                <span class="project-date">2026-10 .. now</span>
               </div>
               <p class="project-tag" data-i18n="project_rooms_tag">Gift to the university</p>
               <h3 data-i18n="project_rooms_title">Room booking for Coventry University Kazakhstan</h3>
               <p class="card-copy" data-i18n="project_rooms_copy">A site where students and staff find a free room on a schedule or a floor map and book it. Small rooms are booked at once, the rest go to an administrator, and everyone gets an email. Developed with Islam Bissen.</p>
+              <ul class="points"><li data-i18n="points_rooms_1">The database itself refuses overlapping bookings: none got through in a test of 384 simultaneous requests.</li><li data-i18n="points_rooms_2">If a room is taken, the site suggests similar free ones.</li><li data-i18n="points_rooms_3">Sign-in by emailed code, with no passwords.</li></ul>
               <ul class="chips"><li>React</li><li>TypeScript</li><li>Express</li><li>SQLite</li><li>Docker</li><li data-i18n="chip_live">live</li></ul>
               <div class="card-actions">
                 <a class="action-btn action-primary" href="https://booking.31-220-92-154.sslip.io/" target="_blank" rel="noopener" data-i18n="link_live">Live site</a>
@@ -252,13 +254,13 @@ core/   <span class="t-dim">versions, units, action log</span>
             </div>
           </article>
 
-          <div class="project-grid">
+          <div class="project-grid grid-medium">
             <article class="project-card">
               <div class="project-thumb thumb-logo">
                 <img src="img/primeteens-logo.webp" width="400" height="400" loading="lazy" alt="PrimeTeens logo" />
               </div>
               <div class="project-body">
-                <p class="project-tag" data-i18n="project_primeteens_tag">Summer school platform</p>
+                <div class="project-top"><p class="project-tag" data-i18n="project_primeteens_tag">Summer school platform</p><span class="project-date">2026-06 .. 2026-10</span></div>
                 <h3 data-i18n="project_primeteens_title">PrimeTeens mentor bot and platform</h3>
                 <p class="card-copy" data-i18n="project_primeteens_copy">A Telegram bot and web platform for a summer intensive: lesson reminders, a short survey after each lesson with voice answers, online workbooks and homework review.</p>
                 <ul class="chips"><li>aiogram</li><li>Next.js</li><li>PostgreSQL</li><li>Whisper</li></ul>
@@ -270,12 +272,42 @@ core/   <span class="t-dim">versions, units, action log</span>
             </article>
 
             <article class="project-card">
+              <div class="project-thumb thumb-wide">
+                <img src="img/safety-reports.webp" width="1200" height="760" loading="lazy" alt="Safety reporting platform: monthly summary page with made-up example data" />
+              </div>
+              <div class="project-body">
+                <div class="project-top"><p class="project-tag" data-i18n="project_reports_tag">Internal web platform</p><span class="project-date">2026-10 .. now / demo</span></div>
+                <h3 data-i18n="project_reports_title">Safety reporting platform for a railway</h3>
+                <p class="card-copy" data-i18n="project_reports_copy">Stations used to send monthly safety reports as Excel files that were combined by hand. The platform collects them through a web form, checks the numbers and builds the summary, charts and the official Excel file.</p>
+                <ul class="chips"><li>Python</li><li>Flask</li><li>SQLite</li><li>openpyxl</li><li>Docker</li></ul>
+                <div class="card-actions">
+                <button class="action-btn modal-trigger" type="button" data-modal="project-reports" data-i18n="project_open">open project file</button>
+              </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-thumb thumb-wide">
+                <img src="img/astana-housing-map.webp" width="1200" height="670" loading="lazy" alt="Hexagon map of urban environment quality in Astana" />
+              </div>
+              <div class="project-body">
+                <div class="project-top"><p class="project-tag" data-i18n="project_three_tag">Research</p><span class="project-date">2026</span></div>
+                <h3 data-i18n="project_three_title">Spatial Factors of Housing Prices in Astana</h3>
+                <p class="card-copy" data-i18n="project_three_copy">Earned 3rd place at Lomonosov-2026 with research on how location-linked variables shape housing prices in Astana.</p>
+                <ul class="chips"><li>ArcGIS</li><li data-i18n="chip_hex">1 km hex grid</li><li>Krisha.kz</li><li>OpenStreetMap</li><li>2GIS</li><li data-i18n="chip_corr">correlation</li></ul>
+                <div class="card-actions">
+                <button class="action-btn modal-trigger" type="button" data-modal="project-research" data-i18n="project_open">open project file</button>
+              </div>
+              </div>
+            </article>
+
+            <article class="project-card">
               <div class="project-thumb thumb-pair">
                 <img src="img/childinfo.webp" width="420" height="900" loading="lazy" alt="ChildInfo app screen" />
                 <img src="img/childinfo-poster.webp" width="506" height="900" loading="lazy" alt="ChildInfo poster in a hospital corridor" />
               </div>
               <div class="project-body">
-                <p class="project-tag" data-i18n="project_autism_tag">Anisa Spectrum</p>
+                <div class="project-top"><p class="project-tag" data-i18n="project_autism_tag">Anisa Spectrum</p><span class="project-date">2024-09 .. 2024-12</span></div>
                 <h3 data-i18n="project_autism_title">Autism Spectrum (ChildInfo)</h3>
                 <p class="card-copy" data-i18n="project_autism_copy">Built the UI/UX and PostgreSQL-backed data layer for an early autism-diagnosis app now deployed and postered in a local hospital.</p>
                 <ul class="chips"><li>UI/UX</li><li>PostgreSQL</li><li data-i18n="chip_deployed">deployed</li></ul>
@@ -284,51 +316,12 @@ core/   <span class="t-dim">versions, units, action log</span>
                 </div>
               </div>
             </article>
+          </div>
 
+          <div class="project-grid grid-small">
             <article class="project-card">
-              <div class="project-thumb thumb-wide">
-                <img src="img/library-site.webp" width="1200" height="517" loading="lazy" alt="Coventry University Kazakhstan library website" />
-              </div>
               <div class="project-body">
-                <p class="project-tag" data-i18n="project_one_tag">Library Automation Intern</p>
-                <h3 data-i18n="project_one_title">Coventry Kazakhstan library platform</h3>
-                <p class="card-copy" data-i18n="project_one_copy">The library's live website: QR self-service book issuance through eLibra, event registration, admin pages and an AI Librarian chat that answers from the catalog, rules and site content.</p>
-                <ul class="chips"><li>FastAPI</li><li>Playwright RPA</li><li>Pinecone</li><li>Ollama</li><li data-i18n="chip_live">live</li></ul>
-                <div class="card-actions">
-                  <a class="action-btn action-primary" href="https://library.coventry.edu.kz/" target="_blank" rel="noopener" data-i18n="link_live">Live site</a>
-                  <button class="action-btn modal-trigger" type="button" data-modal="project-elibra" data-i18n="project_open">open project file</button>
-                  <a class="action-btn" href="https://github.com/sprinterz5/library-qr" target="_blank" rel="noopener">GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-thumb thumb-wide">
-                <img src="img/roomly.webp" width="1200" height="569" loading="lazy" alt="Roomly booking calendar" />
-              </div>
-              <div class="project-body">
-                <p class="project-tag" data-i18n="project_two_tag">University Product</p>
-                <h3 data-i18n="project_two_title">Roomly</h3>
-                <p class="card-copy" data-i18n="project_two_copy">Built a room reservation system with role-based flows, approval logic, calendar management, and Telegram onboarding.</p>
-                <ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>Telegram Mini App</li></ul>
-                <div class="card-actions">
-                  <button class="action-btn modal-trigger" type="button" data-modal="project-roomly" data-i18n="project_open">open project file</button>
-                  <a class="action-btn" href="https://github.com/sprinterz5/roomly" target="_blank" rel="noopener">GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-thumb thumb-term" aria-hidden="true">
-                <pre><span class="t-prompt">$</span> python3 bloodyctl.py info
-<span class="t-dim">A4Tech Bloody W95 Max  09da:1434</span>
-<span class="t-prompt">$</span> python3 bloodyctl.py dpi 1600 --slot 0
-<span class="t-ok">ok</span>  slot 0 -> 1600 dpi
-<span class="t-prompt">$</span> python3 bloodyctl.py rainbow
-<span class="t-r">■</span><span class="t-o">■</span><span class="t-y">■</span><span class="t-g">■</span><span class="t-b">■</span><span class="t-v">■</span>  ring lit</pre>
-              </div>
-              <div class="project-body">
-                <p class="project-tag" data-i18n="project_bloody_tag">Hardware on Linux</p>
+                <div class="project-top"><p class="project-tag" data-i18n="project_bloody_tag">Hardware on Linux</p><span class="project-date">2026-10</span></div>
                 <h3 data-i18n="project_bloody_title">Bloody W95 mouse on Linux</h3>
                 <p class="card-copy" data-i18n="project_bloody_copy">The mouse ships with Windows-only software, so I decoded its USB protocol and wrote a Python tool that sets RGB and DPI over hidraw.</p>
                 <ul class="chips"><li>Python</li><li>hidraw</li><li>USB</li><li data-i18n="chip_re">reverse engineering</li></ul>
@@ -340,18 +333,10 @@ core/   <span class="t-dim">versions, units, action log</span>
             </article>
 
             <article class="project-card">
-              <div class="project-thumb thumb-term" aria-hidden="true">
-                <pre><span class="t-prompt">$</span> python src/diagnose.py
-<span class="t-dim">burst:</span> down 1, down z   <span class="t-y">&lt;- one press</span>
-<span class="t-prompt">$</span> python src/engine.py
-<span class="t-dim">ghosts</span>  1&gt;z 2&gt;x 3&gt;c 4&gt;v 7&gt;m 8&gt;, 9&gt;. 0&gt;\
-<span class="t-dim">pairs </span>  a/z s/x d/c f/v j/m k/, l/.
-<span class="t-ok">caps lock</span> picks the second key</pre>
-              </div>
               <div class="project-body">
-                <p class="project-tag" data-i18n="project_debounce_tag">Builder Story</p>
+                <div class="project-top"><p class="project-tag" data-i18n="project_debounce_tag">Builder Story</p><span class="project-date">2026</span></div>
                 <h3 data-i18n="project_debounce_title">Tea-damaged keyboard -&gt; ghost-key filter</h3>
-                <p class="card-copy" data-i18n="project_debounce_copy">Tea shorted my friend's keyboard matrix: one press fired two scan codes. I logged the bursts, mapped which keys ghost which, and wrote a global hook that drops the ghosts. For pairs the signal can't tell apart, Caps Lock picks the second key.</p>
+                <p class="card-copy" data-i18n="project_debounce_copy">Tea shorted a friend's keyboard, so one press fired two keys. I mapped which keys ghost which and wrote a filter that drops the extra ones.</p>
                 <ul class="chips"><li>Python</li><li data-i18n="chip_hook">global keyboard hook</li><li>Windows</li></ul>
                 <div class="card-actions">
                   <button class="action-btn modal-trigger" type="button" data-modal="project-debounce" data-i18n="project_open">open project file</button>
@@ -359,26 +344,20 @@ core/   <span class="t-dim">versions, units, action log</span>
                 </div>
               </div>
             </article>
-          </div>
 
-          <article class="feature-card feature-research">
-            <figure class="feature-shot">
-              <img src="img/astana-housing-map.webp" width="1200" height="670" loading="lazy" alt="Hexagon map of urban environment quality in Astana" />
-            </figure>
-            <div class="feature-copy">
-              <div class="file-meta">
-                <p class="file-name">astana_housing.research</p>
-                <p class="file-status">lomonosov-2026 / 3rd of 20 reports</p>
+            <article class="project-card">
+              <div class="project-body">
+                <div class="project-top"><p class="project-tag" data-i18n="project_two_tag">University Product</p><span class="project-date">2026-01</span></div>
+                <h3 data-i18n="project_two_title">Roomly</h3>
+                <p class="card-copy" data-i18n="project_two_copy">Built a room reservation system with role-based flows, approval logic, calendar management, and Telegram onboarding.</p>
+                <ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>Telegram Mini App</li></ul>
+                <div class="card-actions">
+                  <button class="action-btn modal-trigger" type="button" data-modal="project-roomly" data-i18n="project_open">open project file</button>
+                  <a class="action-btn" href="https://github.com/sprinterz5/roomly" target="_blank" rel="noopener">GitHub</a>
+                </div>
               </div>
-              <p class="project-tag" data-i18n="project_three_tag">Research</p>
-              <h3 data-i18n="project_three_title">Spatial Factors of Housing Prices in Astana</h3>
-              <p class="card-copy" data-i18n="project_three_copy">Earned 3rd place at Lomonosov-2026 with research on how location-linked variables shape housing prices in Astana.</p>
-              <ul class="chips"><li>ArcGIS</li><li data-i18n="chip_hex">1 km hex grid</li><li>Krisha.kz</li><li>OpenStreetMap</li><li>2GIS</li><li data-i18n="chip_corr">correlation</li></ul>
-              <div class="card-actions">
-                <button class="action-btn modal-trigger" type="button" data-modal="project-research" data-i18n="project_open">open project file</button>
-              </div>
-            </div>
-          </article>
+            </article>
+          </div>
         </section>
 
         <section class="section reveal" id="experience">
