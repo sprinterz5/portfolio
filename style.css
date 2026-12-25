@@ -504,3 +504,58 @@ h3{font-size:1.06rem;font-weight:560}
 @media (max-width:900px){.chap{grid-template-columns:minmax(0,1fr);gap:.8rem}.first.half{gap:2rem}.half>.duo{height:min(100vw,480px)}}
 .short .chap:first-child{border-top:0;padding-top:0}
 @media (min-width:901px){.more .w{grid-template-rows:1fr auto 1fr}.more .w .fig{grid-area:1/1/4/span 7}.more .w .more-link{grid-column:span 5}}
+
+/* Icons. Stroke signs from Lucide, brand marks from Simple Icons; colour comes from the text. */
+.ic{flex:none;display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.lk{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none}
+.lk .tx{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em}
+.lk>.ic,.lk>.sw{color:var(--ink)}
+.sw{display:inline-grid;flex:none}
+.sw .ic{grid-area:1/1}
+.sw .ic+.ic{opacity:0;scale:.6}
+:is(a,button):is(:hover,:focus-visible) .sw .ic{opacity:0;scale:.6}
+:is(a,button):is(:hover,:focus-visible) .sw .ic+.ic{opacity:1;scale:1}
+#theme .ic{grid-area:1/1;width:1.25rem;height:1.25rem}
+#theme .go-sun,:root[data-theme=dark] #theme .go-moon{opacity:0;rotate:-70deg;scale:.5}
+:root[data-theme=dark] #theme .go-sun{opacity:1;rotate:0deg;scale:1}
+.take .ic,.take .sw{margin-right:.55rem}
+.take .sw .ic{margin:0}
+.tabs button{display:inline-flex;align-items:center;gap:.45rem}
+.tabs [aria-pressed=true] .ic{color:var(--ink)}
+.steps li:has(.st)::before{display:none}
+.st{display:grid;place-items:center start;align-self:center}
+.st .ic{grid-area:1/1}
+.st .ic+.ic{opacity:0;scale:.5}
+.steps li.now .st{color:var(--ink)}
+#steps li.now .st .ic,.steps li.done .st .ic,.steps li.weak .st .ic{opacity:0;scale:.5}
+#steps li.now .st .ic:nth-child(2),.steps li.weak .st .ic:nth-child(2),.steps li.done .st .ic:nth-child(3){opacity:1;scale:1;color:var(--ink)}
+.queue .ic,.stamp .ic,.refused .ic,.who h3 .ic,.wins .ic,.place .ic,.todo small .ic,.verdict .ic{margin-right:.4rem}
+.sit dt{display:flex;align-items:center;gap:.6rem}
+.sit dt .ic,.wins .ic{color:var(--ink)}
+.state .set{margin-right:.55rem}
+.room small .ic{width:1.7em;height:1.7em;vertical-align:top}
+.answers .ic{margin-left:.45rem}
+.tech{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
+.tech>span{display:inline-flex;align-items:center;gap:.45rem}
+.more .links,.study .links{margin-top:1rem;gap:.4rem 1.4rem}
+@media (min-width:901px){.more .w .links{grid-column:span 5;align-self:start}}
+@media (prefers-reduced-motion:no-preference){
+ .ic{transition:opacity .2s,scale .25s cubic-bezier(.3,1.5,.6,1),rotate .3s,translate .2s,color .2s}
+ :is(a,button):hover>.go-right{translate:3px 0}
+ :is(a,button):hover>.go-left{translate:-3px 0}
+ :is(a,button):hover>.go-down{translate:0 3px}
+ a.lk:hover>.go-turn{scale:1.18}
+ button:hover>.go-turn{rotate:-180deg}
+ .pop{animation:pop .35s cubic-bezier(.3,1.5,.6,1)}
+ .spin,#steps li.now .st .ic:nth-child(2){animation:spin .9s linear infinite}
+ .todo li:hover .fixing{animation:fixing .5s ease-in-out 2}
+ [data-w=fans][aria-pressed=true] .ic{animation:spin 1.4s linear infinite}
+}
+@keyframes pop{from{scale:.4;opacity:0}}
+@keyframes spin{to{rotate:360deg}}
+@keyframes fixing{50%{rotate:-28deg}}
+.take{display:inline-flex;align-items:center}
+.take .ic{vertical-align:0}
+.answers button .ic{position:static;display:inline-block;width:1.15em;height:1.15em;margin:0 0 0 .4rem;background:none;border-radius:0;box-shadow:none}
+@media (min-width:901px){.wins li{grid-template-columns:9.2rem 12rem minmax(0,1fr)}}
+@media (max-width:900px){.wins li{grid-template-columns:9.2rem minmax(0,1fr)}}

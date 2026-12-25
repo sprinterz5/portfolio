@@ -11,7 +11,7 @@ Static pages in English, Russian and Kazakh, with a light and a dark theme. No f
 - `CV.pdf` - my CV
 - `notes-and-builds.pdf` - scans of my study notes and screenshots of my projects
 
-To run it locally, open `index.html` or serve the folder:
+To run it locally, serve the folder (icons do not load from a plain file):
 
 ```bash
 python3 -m http.server
@@ -25,3 +25,5 @@ Projects mentioned on the site: [Shiftray](https://github.com/sprinterz5/shiftra
 [keyboard-ghost-filter](https://github.com/sprinterz5/keyboard-ghost-filter), and the live sites [library.coventry.edu.kz](https://library.coventry.edu.kz/),
 [room booking for Coventry University Kazakhstan](https://booking.31-220-92-154.sslip.io/),
 [Keleem demo](https://keleem.31-220-92-154.sslip.io/demo) and [CSCA Math](https://csca.31-220-92-154.sslip.io/).
+
+Icons in `img/icons.svg`: [Lucide](https://lucide.dev) (ISC License) and [Simple Icons](https://simpleicons.org) (CC0).

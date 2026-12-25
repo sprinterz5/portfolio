@@ -34,6 +34,7 @@ document.addEventListener("langchange", () => redraws.forEach(f => f()));
     const m = +hour.value, dark = Math.min(1, Math.max(0, (m - 1020) / 240)), n = blocks.filter(b => b.dataset.made <= m).length;
     byId("time").textContent = clock(m);
     day.style.setProperty("--dark", dark); day.style.setProperty("--lit", dark > .45 ? 1 : 0);
+    setIcon(day.querySelector(".state .set"), m < 600 ? "sunrise" : m < 1200 ? "sun" : "moon");
     byId("status").textContent = m < 600 ? say("The salon isn’t open yet", "Салон ещё закрыт", "Салон әлі ашылған жоқ") : m < 1200 ? say("The salon is open", "Салон работает", "Салон ашық") : say("Salon closed. Bookings keep coming.", "Салон закрыт. Запись идёт.", "Салон жабық. Жазылу жүріп жатыр.");
     byId("count").textContent = say("Booked for tomorrow: ", "Записей на завтра: ", "Ертеңге жазылғандар: ") + n;
     for (const b of blocks) b.classList.toggle("on", b.dataset.made <= m);
@@ -64,13 +65,13 @@ document.addEventListener("langchange", () => redraws.forEach(f => f()));
     byId("tangent").setAttribute("d", `M${x - dx} ${y - k * dx}L${x + dx} ${y + k * dx}`);
   };
   const draw = () => {
-    cards.forEach((c, i) => { c.hidden = i !== topic }); tabs.forEach((b, i) => b.setAttribute("aria-pressed", i === topic));
+    cards.forEach((c, i) => { c.hidden = i !== topic }); tabs.forEach((b, i) => { b.setAttribute("aria-pressed", i === topic); if (i in result) setIcon(b.querySelector(".ic"), result[i] ? "check" : "repeat-2") });
     marks.forEach((m, i) => m.setAttribute("class", "mark" + (i === topic ? " now" : "") + (i in result ? result[i] ? " right" : " wrong" : "")));
   };
   const go = i => { topic = i; place(at[i]); draw() };
   tabs.forEach((b, i) => { b.onclick = () => go(i) });
   cards.forEach((c, i) => c.querySelectorAll("button").forEach((b, k, all) => {
-    b.onclick = () => { const ok = k === +c.dataset.right; result[i] = ok; all.forEach(a => { a.className = "" }); b.className = ok ? "right" : "wrong"; draw() };
+    b.onclick = () => { const ok = k === +c.dataset.right; result[i] = ok; all.forEach(a => { a.className = ""; a.querySelector(".ic")?.remove() }); b.className = ok ? "right" : "wrong"; b.append(icon(ok ? "check" : "x", "pop")); draw() };
   }));
   // The point follows the cursor; the question changes only on a press, so it stays while you reach for the answer.
   const spot = e => new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
@@ -95,7 +96,11 @@ document.addEventListener("langchange", () => redraws.forEach(f => f()));
   const draw = () => {
     const mine = rooms.filter(r => r.classList.contains("mine")).length, theirs = rooms.filter(r => r.classList.contains("theirs")).length;
     const over = mine + theirs === rooms.length, n = news?.room;
-    for (const r of rooms) r.querySelector("small").textContent = r.classList.contains("mine") ? say("yours", "ваша", "сіздікі") : r.classList.contains("theirs") ? say("taken", "занята", "бос емес") : say("free", "свободна", "бос");
+    for (const r of rooms) {
+      const [sign, word] = r.classList.contains("mine") ? ["user-round-check", say("yours", "ваша", "сіздікі")] : r.classList.contains("theirs") ? ["lock", say("taken", "занята", "бос емес")] : ["door-open", say("free", "свободна", "бос")];
+      const s = r.querySelector("small"); if (!s.firstChild) s.append(icon(sign)); setIcon(s.firstChild, sign);
+      r.setAttribute("aria-label", r.dataset.room + ", " + word); r.title = word;
+    }
     byId("verdict").textContent = over ? say(`No rooms left. You got ${mine}, they got ${theirs}.`, `Комнаты кончились. У вас ${mine}, у соперника ${theirs}.`, `Бөлме қалмады. Сізде ${mine}, қарсыласта ${theirs}.`)
       : !news ? say("Try to book a room before the other cursor does.", "Попробуйте забронировать раньше второго курсора.", "Екінші курсордан бұрын брондап көріңіз.")
       : news.mine ? say(`Room ${n} is yours. Now they can’t take it.`, `Комната ${n} ваша. Второй её уже не займёт.`, `${n} бөлме сіздікі. Енді оны ешкім алмайды.`)

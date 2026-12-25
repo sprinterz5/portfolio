@@ -13,7 +13,7 @@ function draw() {
     const box = document.createElement("p"), b = document.createElement("b");
     box.className = won ? "stamp new" : "refused";
     b.textContent = won ? say("Booked", "Забронировано", "Брондалды") : say("Just taken", "Уже заняли", "Жаңа ғана алынды");
-    box.append(b, won ? say("Room 302, 10:00–11:00", "Комната 302, 10:00–11:00", "302 бөлме, 10:00–11:00") : say("Free and similar: 303 and 305", "Свободны похожие: 303 и 305", "Ұқсас бос бөлмелер: 303 және 305"));
+    b.prepend(icon(won ? "check" : "lock")); box.append(b, won ? say("Room 302, 10:00–11:00", "Комната 302, 10:00–11:00", "302 бөлме, 10:00–11:00") : say("Free and similar: 303 and 305", "Свободны похожие: 303 и 305", "Ұқсас бос бөлмелер: 303 және 305"));
     res.append(box);
   });
   for (const r of ["303", "305"]) document.querySelector(`[data-r="${r}"]`).className = phase === "done" ? "offer" : "";

@@ -8,20 +8,20 @@ function draw() {
   $("queue").replaceChildren(...[now, ...waiting].filter(Boolean).map(b => {
     const li = document.createElement("li"), s = document.createElement("span"), name = document.createElement("span");
     name.textContent = book(b); s.textContent = b === now ? say("in progress", "оформляется", "рәсімделуде") : say("waiting", "ждёт", "күтуде");
-    li.append(name, s); return li;
+    s.prepend(b === now ? icon("loader-circle", "spin") : icon("clock")); li.append(name, s); return li;
   }));
   $("take").disabled = waiting.length >= 3;
   $("state").textContent = now ? book(now) : n ? say("Free.", "Свободен.", "Бос.") : say("Waiting for the first book.", "Ждёт первую книгу.", "Бірінші кітапты күтуде.");
   $("log").replaceChildren(...stamps.map((b, i) => {
     const li = document.createElement("li"), t = document.createElement("b"); li.className = "stamp" + (b.fresh && !i ? " new" : "");
-    t.textContent = say("Issued", "Выдано", "Берілді"); li.append(t, book(b) + say(", return by ", ", вернуть ", ", қайтару: ") + due()); return li;
+    t.textContent = say("Issued", "Выдано", "Берілді"); t.prepend(icon("book-check")); li.append(t, book(b) + say(", return by ", ", вернуть ", ", қайтару: ") + due()); return li;
   }));
 }
 async function run() {
   while ((now = waiting.shift())) {
     draw();
     for (const s of steps) { s.className = ""; s.lastElementChild.textContent = "" }
-    const values = ["", now.reader, now.code, due(), "✓"];
+    const values = ["", now.reader, now.code, due(), ""];
     for (const [i, s] of steps.entries()) { s.className = "now"; await wait(480); s.lastElementChild.textContent = values[i]; s.className = "done" }
     for (const b of stamps) b.fresh = false;
     stamps.unshift({ ...now, fresh: true }); stamps.length = Math.min(stamps.length, 3);

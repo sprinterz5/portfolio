@@ -24,4 +24,16 @@ document.getElementById("theme").onclick = () => {
 
 // Three-language text for scripts: say("en", "ru", "kk")
 const say = (en, ru, kk) => ({ en, ru, kk })[root.lang];
+// Icons live in one file; setIcon swaps the sign inside an existing one.
+const ICONS = document.querySelector("use").getAttribute("href").split("#")[0];
+function setIcon(svg, name) {
+  const use = svg.firstElementChild, href = ICONS + "#" + name;
+  if (use.getAttribute("href") === href) return;
+  use.setAttribute("href", href); svg.classList.remove("pop"); svg.getBoundingClientRect(); svg.classList.add("pop");
+}
+function icon(name, cls = "") {
+  const ns = "http://www.w3.org/2000/svg", svg = document.createElementNS(ns, "svg"), use = document.createElementNS(ns, "use");
+  svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); svg.setAttribute("class", ("ic " + cls).trim());
+  use.setAttribute("href", ICONS + "#" + name); svg.append(use); return svg;
+}
 const wait = ms => new Promise(done => setTimeout(done, ms));
