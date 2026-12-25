@@ -559,3 +559,7 @@ h3{font-size:1.06rem;font-weight:560}
 .answers button .ic{position:static;display:inline-block;width:1.15em;height:1.15em;margin:0 0 0 .4rem;background:none;border-radius:0;box-shadow:none}
 @media (min-width:901px){.wins li{grid-template-columns:9.2rem 12rem minmax(0,1fr)}}
 @media (max-width:900px){.wins li{grid-template-columns:9.2rem minmax(0,1fr)}}
+.me h3{margin-top:2.2rem;font-size:1.15rem}
+.me h3+.wins{margin-top:.8rem}
+@media (min-width:901px){.me>img{position:sticky;top:2rem}}
+@media (max-width:600px){.wins li{grid-template-columns:auto minmax(0,1fr)}.wins li>span:last-child{grid-column:1/-1}}
